@@ -4,13 +4,18 @@
    Leaflet / Flatpickr keep initialising exactly as before. Browsers
    without support (Firefox, older Safari) just navigate normally.
 
-   Direction types come from ViewTransitionTypes.astro:
-     deeper     home -> hub -> detail   slide 280ms, right-to-left
-     shallower  detail -> hub -> home   slide 280ms, left-to-right
-     lateral    same depth              as deeper
-   Shared elements (card image -> hero / route map) carry the same
-   view-transition-name on both pages, derived from the path
-   (src/lib/view-transition.ts), so they morph in both directions.
+   The page itself only gets a very quick dissolve; the movement is
+   carried by shared elements, whose names come from the destination
+   path (src/lib/view-transition.ts):
+
+     titles   card heading <-> page heading   both directions
+     images   hero photo / route map -> its card   BACK only
+
+   Going in, the photo does not fly into the full-bleed hero (it had to
+   grow, crop and dim under the overlay for little gain); coming back it
+   shrinks into the card it came from. Direction comes from
+   ViewTransitionTypes.astro: deeper | shallower | lateral.
+
    Persistent UI: site-nav and sticky-cta are their own groups.
 ---------------------------------------------------------------- */
 @media (prefers-reduced-motion: no-preference) {
@@ -18,38 +23,36 @@
     navigation: auto;
   }
 
-  /* Directional slide. Old and new share one duration and curve and the
-     UA's plus-lighter blend is left untouched, so opacities still sum
-     to 1 and the page never dips to the background. Deeper moves travel
-     right-to-left, shallower left-to-right. 24px is a nudge, not a
-     swipe: it signals direction without dragging the whole page. */
+  /* Page: a barely-there dissolve. Old and new share duration and curve
+     and the UA's plus-lighter blend is untouched, so opacities sum to 1
+     and the page never dips to the background colour. */
   ::view-transition-old(root),
   ::view-transition-new(root) {
-    animation-duration: 280ms;
+    animation-duration: 120ms;
     animation-timing-function: var(--ease-out-strong);
   }
-  ::view-transition-old(root) {
-    animation-name: vt-out-left;
+
+  /* Images carry their name in --vt-name; it is only applied on the way
+     back. Forward navigation switches it off on both pages. */
+  [data-vt-img] {
+    view-transition-name: var(--vt-name);
+    view-transition-class: vt-media;
   }
-  ::view-transition-new(root) {
-    animation-name: vt-in-right;
-  }
-  :root:active-view-transition-type(shallower)::view-transition-old(root) {
-    animation-name: vt-out-right;
-  }
-  :root:active-view-transition-type(shallower)::view-transition-new(root) {
-    animation-name: vt-in-left;
+  :root:active-view-transition-type(deeper) [data-vt-img],
+  :root:active-view-transition-type(lateral) [data-vt-img] {
+    view-transition-name: none;
   }
 
-  /* Shared elements: one calm move, cropped rather than stretched. Same
-     280ms as the page dissolve, so the photo lands with the page rather
-     than travelling over an already-finished one. */
+  /* Shared elements move together, on one calm curve. */
   ::view-transition-group(*) {
     animation-duration: 280ms;
     animation-timing-function: var(--ease-in-out-strong);
   }
-  ::view-transition-old(*),
-  ::view-transition-new(*) {
+  /* Photos are cropped to the moving box, never stretched. Titles keep
+     the UA default (width 100%, height auto) so text is scaled, not
+     distorted. */
+  ::view-transition-old(*.vt-media),
+  ::view-transition-new(*.vt-media) {
     height: 100%;
     object-fit: cover;
   }
@@ -58,31 +61,6 @@
      cross-fade of their contents (e.g. nav transparent -> stuck). */
   ::view-transition-group(site-nav),
   ::view-transition-group(sticky-cta) {
-    animation-duration: 180ms;
-  }
-}
-
-@keyframes vt-out-left {
-  to {
-    opacity: 0;
-    transform: translateX(-24px);
-  }
-}
-@keyframes vt-out-right {
-  to {
-    opacity: 0;
-    transform: translateX(24px);
-  }
-}
-@keyframes vt-in-right {
-  from {
-    opacity: 0;
-    transform: translateX(24px);
-  }
-}
-@keyframes vt-in-left {
-  from {
-    opacity: 0;
-    transform: translateX(-24px);
+    animation-duration: 120ms;
   }
 }

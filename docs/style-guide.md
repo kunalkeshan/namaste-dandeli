@@ -93,16 +93,17 @@ instant.
 CSS-only, in `src/styles/view-transitions.css`; no `ClientRouter`, so every page stays a
 full load and the other scripts keep initialising. Unsupported browsers navigate normally.
 
-| Move                           | Effect                                     |
-| ------------------------------ | ------------------------------------------ |
-| deeper (home → hub → detail)   | root slide 24px right→left + fade, 280ms   |
-| shallower (back / up a level)  | slide 24px left→right + fade, 280ms        |
-| card image → detail hero / map | shared-element morph, 280ms, in-out-strong |
-| nav bar, mobile sticky CTA     | own groups (`site-nav`, `sticky-cta`)      |
+| Move                        | Effect                                          |
+| --------------------------- | ----------------------------------------------- |
+| any page change             | root cross-dissolve, 120ms                      |
+| card title ↔ page heading   | shared-element morph, 280ms, in-out-strong      |
+| hero photo / map → its card | morph on BACK only (`shallower`/`history-back`) |
+| nav bar, mobile sticky CTA  | own groups (`site-nav`, `sticky-cta`)           |
 
 Direction comes from `ViewTransitionTypes.astro` (the one allow-listed script). Card and
-destination share `view-transition-name` from `vtName(path)` in `src/lib/view-transition.ts`;
-names must be unique per page. Reduced motion: the `@view-transition` rule is not emitted.
+destination share names from `vtTitle()` / `vtImg()` in `src/lib/view-transition.ts`
+(`vt-title-<path>`, `vt-img-<path>`); names must be unique per page. Images carry the name
+in `--vt-name`, and CSS applies it only on the way back. Reduced motion: the `@view-transition` rule is not emitted.
 Moving to `ClientRouter` later means re-initialising Motion, FAQ, Leaflet and Flatpickr on
 `astro:page-load`, sending GA `page_view`, and rewriting the `verify-content` script audit.
 

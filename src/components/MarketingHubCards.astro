@@ -5,7 +5,7 @@ import RouteOsmMap from './RouteOsmMap.astro';
 import { getContent, marketingPath } from '../content';
 import type { MarketingPage } from '../content';
 import { render } from '../content/confirmed';
-import { vtName, vtStyle } from '../lib/view-transition';
+import { vtImg, vtTitle } from '../lib/view-transition';
 
 interface Props {
   section: MarketingPage['section'];
@@ -51,11 +51,11 @@ const stayFor = (p: MarketingPage) =>
                   stops={p.routeStops}
                   variant="card"
                   mapId={`route-card-${p.slug}`}
-                  transitionName={vtName(href)}
+                  transitionPath={href}
                 />
               ) : stay && stay.photos.length > 0 ? (
                 <>
-                  <div class="img-frame rounded-lg" style={vtStyle(href)}>
+                  <div class="img-frame rounded-lg" {...vtImg(href)}>
                     <Carousel
                       photos={stay.photos}
                       label={stay.kind}
@@ -63,16 +63,16 @@ const stayFor = (p: MarketingPage) =>
                       aspect="aspect-[4/3]"
                     />
                   </div>
-                  <h3 class="mt-4 text-lg font-display decoration-accent underline-offset-4 group-hover:underline">
+                  <h3
+                    class="mt-4 text-lg font-display decoration-accent underline-offset-4 group-hover:underline"
+                    {...vtTitle(href)}
+                  >
                     {stay.kind}
                   </h3>
                   <p class="mt-1.5 text-sm text-muted-foreground">{stay.blurb}</p>
                 </>
               ) : img ? (
-                <div
-                  class="img-frame mb-4 overflow-hidden rounded-lg"
-                  style={vtStyle(href)}
-                >
+                <div class="img-frame mb-4 overflow-hidden rounded-lg" {...vtImg(href)}>
                   <CommonsImage
                     img={img}
                     sizes="(min-width: 1024px) 28vw, (min-width: 640px) 44vw, 90vw"
@@ -83,7 +83,10 @@ const stayFor = (p: MarketingPage) =>
               ) : null}
               {!(section === 'stays' && stay && stay.photos.length > 0) && (
                 <>
-                  <h3 class="text-lg font-display decoration-accent underline-offset-4 group-hover:underline">
+                  <h3
+                    class="text-lg font-display decoration-accent underline-offset-4 group-hover:underline"
+                    {...vtTitle(href)}
+                  >
                     {p.pageTitle}
                   </h3>
                   <p class="mt-1.5 line-clamp-3 text-sm text-muted-foreground">
