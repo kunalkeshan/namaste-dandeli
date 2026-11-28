@@ -95,8 +95,8 @@ full load and the other scripts keep initialising. Unsupported browsers navigate
 
 | Move                           | Effect                                     |
 | ------------------------------ | ------------------------------------------ |
-| deeper (home → hub → detail)   | root cross-dissolve, 280ms                 |
-| shallower (back / up a level)  | same cross-dissolve, 280ms                 |
+| deeper (home → hub → detail)   | root slide 24px right→left + fade, 280ms   |
+| shallower (back / up a level)  | slide 24px left→right + fade, 280ms        |
 | card image → detail hero / map | shared-element morph, 280ms, in-out-strong |
 | nav bar, mobile sticky CTA     | own groups (`site-nav`, `sticky-cta`)      |
 

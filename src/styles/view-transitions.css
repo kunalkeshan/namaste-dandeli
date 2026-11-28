@@ -5,8 +5,8 @@
    without support (Firefox, older Safari) just navigate normally.
 
    Direction types come from ViewTransitionTypes.astro:
-     deeper     home -> hub -> detail   cross-dissolve 280ms
-     shallower  detail -> hub -> home   cross-dissolve 280ms
+     deeper     home -> hub -> detail   slide 280ms, right-to-left
+     shallower  detail -> hub -> home   slide 280ms, left-to-right
      lateral    same depth              as deeper
    Shared elements (card image -> hero / route map) carry the same
    view-transition-name on both pages, derived from the path
@@ -18,14 +18,27 @@
     navigation: auto;
   }
 
-  /* A true cross-dissolve: old and new run the SAME duration and curve,
-     and the UA's plus-lighter blend (left untouched) makes their
-     opacities sum to 1. Different durations left a gap where both were
-     part-transparent, so the page dipped to the background colour. */
+  /* Directional slide. Old and new share one duration and curve and the
+     UA's plus-lighter blend is left untouched, so opacities still sum
+     to 1 and the page never dips to the background. Deeper moves travel
+     right-to-left, shallower left-to-right. 24px is a nudge, not a
+     swipe: it signals direction without dragging the whole page. */
   ::view-transition-old(root),
   ::view-transition-new(root) {
     animation-duration: 280ms;
     animation-timing-function: var(--ease-out-strong);
+  }
+  ::view-transition-old(root) {
+    animation-name: vt-out-left;
+  }
+  ::view-transition-new(root) {
+    animation-name: vt-in-right;
+  }
+  :root:active-view-transition-type(shallower)::view-transition-old(root) {
+    animation-name: vt-out-right;
+  }
+  :root:active-view-transition-type(shallower)::view-transition-new(root) {
+    animation-name: vt-in-left;
   }
 
   /* Shared elements: one calm move, cropped rather than stretched. Same
@@ -46,5 +59,30 @@
   ::view-transition-group(site-nav),
   ::view-transition-group(sticky-cta) {
     animation-duration: 180ms;
+  }
+}
+
+@keyframes vt-out-left {
+  to {
+    opacity: 0;
+    transform: translateX(-24px);
+  }
+}
+@keyframes vt-out-right {
+  to {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+}
+@keyframes vt-in-right {
+  from {
+    opacity: 0;
+    transform: translateX(24px);
+  }
+}
+@keyframes vt-in-left {
+  from {
+    opacity: 0;
+    transform: translateX(-24px);
   }
 }
