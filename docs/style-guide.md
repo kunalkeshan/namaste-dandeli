@@ -95,9 +95,9 @@ full load and the other scripts keep initialising. Unsupported browsers navigate
 
 | Move                           | Effect                                     |
 | ------------------------------ | ------------------------------------------ |
-| deeper (home → hub → detail)   | root fade + 8px rise, 260ms                |
-| shallower (back / up a level)  | root fade only, 180ms                      |
-| card image → detail hero / map | shared-element morph, 400ms, in-out-strong |
+| deeper (home → hub → detail)   | root cross-dissolve, 280ms                 |
+| shallower (back / up a level)  | same cross-dissolve, 280ms                 |
+| card image → detail hero / map | shared-element morph, 280ms, in-out-strong |
 | nav bar, mobile sticky CTA     | own groups (`site-nav`, `sticky-cta`)      |
 
 Direction comes from `ViewTransitionTypes.astro` (the one allow-listed script). Card and

@@ -5,9 +5,9 @@
    without support (Firefox, older Safari) just navigate normally.
 
    Direction types come from ViewTransitionTypes.astro:
-     deeper     home -> hub -> detail   fade + 8px rise
-     shallower  detail -> hub -> home   shorter fade, no rise
-     lateral    same depth              fade + rise
+     deeper     home -> hub -> detail   cross-dissolve 280ms
+     shallower  detail -> hub -> home   cross-dissolve 280ms
+     lateral    same depth              as deeper
    Shared elements (card image -> hero / route map) carry the same
    view-transition-name on both pages, derived from the path
    (src/lib/view-transition.ts), so they morph in both directions.
@@ -18,22 +18,21 @@
     navigation: auto;
   }
 
-  ::view-transition-old(root) {
-    animation: vt-fade-out 140ms var(--ease-out-strong) both;
-  }
+  /* A true cross-dissolve: old and new run the SAME duration and curve,
+     and the UA's plus-lighter blend (left untouched) makes their
+     opacities sum to 1. Different durations left a gap where both were
+     part-transparent, so the page dipped to the background colour. */
+  ::view-transition-old(root),
   ::view-transition-new(root) {
-    animation: vt-rise-in 260ms var(--ease-out-strong) both;
-  }
-  :root:active-view-transition-type(shallower)::view-transition-old(root) {
-    animation-duration: 110ms;
-  }
-  :root:active-view-transition-type(shallower)::view-transition-new(root) {
-    animation: vt-fade-in 180ms var(--ease-out-strong) both;
+    animation-duration: 280ms;
+    animation-timing-function: var(--ease-out-strong);
   }
 
-  /* Shared elements: one calm move, cropped rather than stretched. */
+  /* Shared elements: one calm move, cropped rather than stretched. Same
+     280ms as the page dissolve, so the photo lands with the page rather
+     than travelling over an already-finished one. */
   ::view-transition-group(*) {
-    animation-duration: 400ms;
+    animation-duration: 280ms;
     animation-timing-function: var(--ease-in-out-strong);
   }
   ::view-transition-old(*),
@@ -47,22 +46,5 @@
   ::view-transition-group(site-nav),
   ::view-transition-group(sticky-cta) {
     animation-duration: 180ms;
-  }
-}
-
-@keyframes vt-fade-out {
-  to {
-    opacity: 0;
-  }
-}
-@keyframes vt-fade-in {
-  from {
-    opacity: 0;
-  }
-}
-@keyframes vt-rise-in {
-  from {
-    opacity: 0;
-    transform: translateY(8px);
   }
 }
