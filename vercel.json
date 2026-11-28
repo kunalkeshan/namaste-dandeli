@@ -5,6 +5,13 @@
   "framework": "astro",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/things-to-do/supa-dam-sykes-point",
+      "destination": "/things-to-do/sykes-point",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
