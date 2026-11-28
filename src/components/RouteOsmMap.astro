@@ -11,8 +11,10 @@ interface Props {
   stops: RouteStop[];
   variant?: 'detail' | 'card';
   mapId: string;
+  /** view-transition-name shared with the card/detail counterpart. */
+  transitionName?: string;
 }
-const { stops, variant = 'detail', mapId } = Astro.props;
+const { stops, variant = 'detail', mapId, transitionName } = Astro.props;
 
 const plotted = withCoordinates(stops);
 if (plotted.length < 2) return null;
@@ -37,6 +39,7 @@ const payload = plotted.map((s) => ({
     class:list={['route-map-shell', height]}
     data-route-map
     data-map-id={mapId}
+    style={transitionName ? `view-transition-name:${transitionName}` : undefined}
     data-variant={variant}
     data-stops={JSON.stringify(payload)}
   >

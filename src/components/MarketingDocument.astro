@@ -22,6 +22,7 @@ import {
   pageShowsRouteMaps,
   photographCredits,
 } from '../lib/page-credits';
+import { vtName } from '../lib/view-transition';
 import type { Route } from '../content/routes';
 import type { Activity } from '../content/activities';
 import type { Stay } from '../content/stays';
@@ -174,6 +175,7 @@ const distanceLine =
       title={page.pageTitle}
       lede={page.lede}
       image={page.heroImage}
+      transitionPath={page.section === 'routes' ? undefined : Astro.url.pathname}
     />
     <RiverDivider from="deep" to="bg" />
     <div class="bg-background pb-12 md:pb-10">
@@ -211,6 +213,7 @@ const distanceLine =
               stops={page.routeStops}
               variant="detail"
               mapId={`route-detail-${page.slug}`}
+              transitionName={vtName(Astro.url.pathname)}
             />
           )}
         {children && children.length > 0 && (

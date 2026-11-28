@@ -10,6 +10,7 @@ import '../styles/global.css';
 import { getContent, type FaqItem, type Img } from '../content';
 import Analytics from '../components/Analytics.astro';
 import StickyCta from '../components/StickyCta.astro';
+import ViewTransitionTypes from '../components/ViewTransitionTypes.astro';
 
 interface Props {
   title: string;
@@ -297,6 +298,7 @@ const ogImageAlt = ogImage?.alt || `${site.name}: cabs, trips and stays across D
       Renders nothing at all until a measurement ID is set.
     */}
     <Analytics />
+    <ViewTransitionTypes />
   </head>
 
   <body class:list={[stickyCta && 'has-mobile-sticky-cta']}>

@@ -2,23 +2,28 @@
 import CommonsImage from './CommonsImage.astro';
 import ForestTexture from './ForestTexture.astro';
 import type { Img } from '../content';
+import { vtStyle } from '../lib/view-transition';
 
 interface Props {
   eyebrow?: string;
   title: string;
   lede: string;
   image: Img | null;
+  /** Path whose card image morphs into this hero; omit when the page's shared element is elsewhere (routes: the map). */
+  transitionPath?: string;
 }
-const { eyebrow, title, lede, image } = Astro.props;
+const { eyebrow, title, lede, image, transitionPath } = Astro.props;
 ---
 
 <div class="relative bg-primary-deep text-primary-foreground">
   {image && (
-    <CommonsImage
-      img={image}
-      sizes="100vw"
-      class="absolute inset-0 h-full w-full object-cover opacity-50"
-    />
+    <div class="absolute inset-0" style={vtStyle(transitionPath)}>
+      <CommonsImage
+        img={image}
+        sizes="100vw"
+        class="h-full w-full object-cover opacity-50"
+      />
+    </div>
   )}
   <div class="absolute inset-0 bg-gradient-to-b from-primary-deep/85 via-primary-deep/70 to-primary-deep"></div>
   <ForestTexture opacity={0.045} />

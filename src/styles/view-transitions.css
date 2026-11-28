@@ -1,0 +1,68 @@
+/* ---------------------------------------------------------------
+   Cross-document View Transitions (no client router, no package).
+   Every page is still a full document load, so Motion / FAQ /
+   Leaflet / Flatpickr keep initialising exactly as before. Browsers
+   without support (Firefox, older Safari) just navigate normally.
+
+   Direction types come from ViewTransitionTypes.astro:
+     deeper     home -> hub -> detail   fade + 8px rise
+     shallower  detail -> hub -> home   shorter fade, no rise
+     lateral    same depth              fade + rise
+   Shared elements (card image -> hero / route map) carry the same
+   view-transition-name on both pages, derived from the path
+   (src/lib/view-transition.ts), so they morph in both directions.
+   Persistent UI: site-nav and sticky-cta are their own groups.
+---------------------------------------------------------------- */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+
+  ::view-transition-old(root) {
+    animation: vt-fade-out 140ms var(--ease-out-strong) both;
+  }
+  ::view-transition-new(root) {
+    animation: vt-rise-in 260ms var(--ease-out-strong) both;
+  }
+  :root:active-view-transition-type(shallower)::view-transition-old(root) {
+    animation-duration: 110ms;
+  }
+  :root:active-view-transition-type(shallower)::view-transition-new(root) {
+    animation: vt-fade-in 180ms var(--ease-out-strong) both;
+  }
+
+  /* Shared elements: one calm move, cropped rather than stretched. */
+  ::view-transition-group(*) {
+    animation-duration: 400ms;
+    animation-timing-function: var(--ease-in-out-strong);
+  }
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* Persistent bars: same box on both pages, so only a short
+     cross-fade of their contents (e.g. nav transparent -> stuck). */
+  ::view-transition-group(site-nav),
+  ::view-transition-group(sticky-cta) {
+    animation-duration: 180ms;
+  }
+}
+
+@keyframes vt-fade-out {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes vt-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes vt-rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}

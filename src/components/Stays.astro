@@ -13,6 +13,7 @@ import Section from './Section.astro';
 import WhatsAppIcon from './icons/WhatsApp.astro';
 import Carousel from './Carousel.astro';
 import { getContent } from '../content';
+import { vtStyle } from '../lib/view-transition';
 const { stays, staysDisclosure, copy, whatsappLink, marketingLinks } = await getContent();
 ---
 
@@ -31,7 +32,7 @@ const { stays, staysDisclosure, copy, whatsappLink, marketingLinks } = await get
       const href = marketingLinks.stay(s.kind);
       const inner = (
         <>
-          <div class="img-frame rounded-lg">
+          <div class="img-frame rounded-lg" style={vtStyle(href)}>
             <Carousel
               photos={s.photos}
               label={s.kind}
