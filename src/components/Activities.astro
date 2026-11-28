@@ -10,7 +10,7 @@ const art: Record<string, (typeof images)[keyof typeof images] | undefined> = {
   'Coracle ride': images.coracle,
   Birdwatching: images.hornbill,
   'Syntheri Rocks': images.syntheri,
-  'Supa Dam & Sykes Point': images.sykesPoint,
+  'Sykes Point': images.sykesPoint,
   // riverDawn is kept for the Stays section, where atmosphere is the point.
   'Jungle safari': images.forestRoad,
 };
@@ -24,7 +24,9 @@ const art: Record<string, (typeof images)[keyof typeof images] | undefined> = {
 >
   <div class="reveal grid gap-x-8 gap-y-12 sm:grid-cols-2">
     {activities.map((a) => {
-      const img = art[a.name];
+      // Name-keyed art for the original cards; any new activity uses its own
+      // first Sanity photo, so adding one needs no code change.
+      const img = art[a.name] ?? a.photos?.[0];
       const href = marketingLinks.activity(a.name);
       return (
         <article class="reveal-child">

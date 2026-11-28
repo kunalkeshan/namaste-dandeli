@@ -2,6 +2,10 @@
 import { defineConfig } from 'astro/config';
 import tailwindcss from '@tailwindcss/vite';
 import sitemap from '@astrojs/sitemap';
+import { loadLastmod } from './src/config/sitemap-lastmod.mjs';
+
+/** pathname → ISO date from Sanity _updatedAt. Empty on failure (no lastmod emitted). */
+const lastmod = await loadLastmod();
 
 /**
  * `site` drives every absolute URL: canonical, og:image, og:url and
@@ -86,21 +90,22 @@ export default defineConfig({
        * page that must rank; the legal pages exist to be findable and
        * almost never change.
        *
-       * `lastmod` is the build time, which is honest for a static
-       * site: the deployed bytes did change then. Dating a legal page
-       * by its Sanity `effectiveDate` would be better still, but the
-       * integration has no per-page hook for it, and inventing a date
-       * here would be the same sin as an unmeasured number.
+       * `lastmod` comes from Sanity `_updatedAt` (see
+       * src/config/sitemap-lastmod.mjs), per URL, so a Studio publish
+       * moves that page's date and a rebuild alone moves nothing. If
+       * Sanity cannot be reached the field is omitted, never invented.
        */
       serialize: (item) => {
         const path = new URL(item.url).pathname.replace(/\/$/, '') || '/';
+        const date = lastmod.get(path);
+        const withDate = date ? { lastmod: new Date(date).toISOString() } : {};
         if (path === '/') {
-          return { ...item, priority: 1.0, changefreq: WEEKLY };
+          return { ...item, ...withDate, priority: 1.0, changefreq: WEEKLY };
         }
         if (path.startsWith('/legal/')) {
-          return { ...item, priority: 0.3, changefreq: YEARLY };
+          return { ...item, ...withDate, priority: 0.3, changefreq: YEARLY };
         }
-        return { ...item, priority: 0.5, changefreq: MONTHLY };
+        return { ...item, ...withDate, priority: 0.5, changefreq: MONTHLY };
       },
     }),
   ],

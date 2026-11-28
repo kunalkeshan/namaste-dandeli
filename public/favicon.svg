@@ -12,7 +12,10 @@
 
     Regenerate both from the designer's original with:
       node scripts/trace-logo.mjs            # page logo, faithful
-      node scripts/trace-logo.mjs --icon     # this file, thickened
+      node scripts/trace-logo.mjs with the icon flag   # this file, thickened
+
+    (No double hyphens inside this comment: XML forbids them, and an
+    invalid SVG is silently skipped by Google's favicon crawler.)
 
     Drawn on the brand green plate so the white D holds against light
     and dark browser chrome. The plate matches theme_color in

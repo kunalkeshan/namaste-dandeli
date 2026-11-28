@@ -51,6 +51,7 @@ export const imageWithMeta = defineType({
           { title: 'Illustration commissioned for this site', value: 'illustration' },
           { title: 'CC0 / public domain', value: 'cc0' },
           { title: 'CC BY-SA 4.0 — credit required', value: 'cc-by-sa-4.0' },
+          { title: 'CC BY-SA 3.0 — credit required', value: 'cc-by-sa-3.0' },
         ],
         layout: 'radio',
       },
@@ -75,8 +76,11 @@ export const imageWithMeta = defineType({
   validation: (Rule) =>
     Rule.custom((img: Record<string, unknown> | undefined) => {
       if (!img?.asset) return true;
-      if (img.licence === 'cc-by-sa-4.0' && !img.credit) {
-        return 'CC BY-SA 4.0 requires attribution. Add the credit, or the licence is breached.';
+      if (
+        (img.licence === 'cc-by-sa-4.0' || img.licence === 'cc-by-sa-3.0') &&
+        !img.credit
+      ) {
+        return 'CC BY-SA requires attribution. Add the credit, or the licence is breached.';
       }
       return true;
     }),

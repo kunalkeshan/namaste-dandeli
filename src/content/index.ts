@@ -280,6 +280,25 @@ async function loadContent() {
           body: s.body,
         }),
       ),
+      quickFacts: ((row.quickFacts ?? []) as { label?: string; value?: string }[])
+        .filter((f) => f?.label?.trim() && f?.value?.trim())
+        .map((f) => ({ label: String(f.label), value: String(f.value) })),
+      body: (Array.isArray(row.body) ? row.body : []) as LegalBlock[],
+      relatedPages: ((row.relatedPages ?? []) as MarketingPage['relatedPages']).filter(
+        (r) => r?.section && r?.slug,
+      ),
+      quickFactsHeading: row.quickFactsHeading
+        ? String(row.quickFactsHeading)
+        : undefined,
+      relatedHeading: row.relatedHeading ? String(row.relatedHeading) : undefined,
+      serviceType: row.serviceType ? String(row.serviceType) : undefined,
+      geo:
+        typeof (row.geo as { lat?: unknown } | null)?.lat === 'number' &&
+        typeof (row.geo as { lng?: unknown } | null)?.lng === 'number'
+          ? (row.geo as { lat: number; lng: number })
+          : undefined,
+      updatedAt: row.updatedAt ? String(row.updatedAt) : undefined,
+      createdAt: row.createdAt ? String(row.createdAt) : undefined,
       faqs: ((row.faqs ?? []) as { question: string; answer: string }[]).filter(
         (f) => f.question?.trim() && f.answer?.trim(),
       ),

@@ -60,6 +60,45 @@ export const marketingPage = defineType({
       of: [{ type: 'pageSection' }],
     }),
     defineField({
+      name: 'quickFacts',
+      title: 'Quick facts',
+      type: 'array',
+      of: [{ type: 'quickFact' }],
+      description:
+        'Short label/value pairs shown as a fact box (e.g. Height — 101 m). Only facts from the approved fact ledger in docs/dandeli-facts.md.',
+    }),
+    defineField({
+      name: 'body',
+      title: 'Guide body',
+      type: 'blockContent',
+      description:
+        'Long-form guide. Heading 1 renders as h2, Heading 2 as h3 (the page title is the only h1). Link to other pages with a relative URL such as /things-to-do/white-water-rafting. Shown after the short sections above.',
+    }),
+    defineField({
+      name: 'quickFactsHeading',
+      type: 'string',
+      description: 'Optional. Heading above the fact box. Blank shows "Quick facts".',
+    }),
+    defineField({
+      name: 'relatedHeading',
+      type: 'string',
+      description: 'Optional. Heading above related links. Blank shows "Related guides".',
+    }),
+    defineField({
+      name: 'serviceType',
+      type: 'string',
+      description:
+        'Route pages only. Plain-words service for search engines, e.g. "Airport transfer". Blank omits it.',
+    }),
+    defineField({
+      name: 'relatedPages',
+      title: 'Related pages',
+      type: 'array',
+      of: [{ type: 'relatedPage' }],
+      description:
+        'Internal links shown at the foot of the page. A link to a page that is not published is dropped at build.',
+    }),
+    defineField({
       name: 'faqs',
       type: 'array',
       of: [{ type: 'faqItem' }],
@@ -94,17 +133,31 @@ export const marketingPage = defineType({
     defineField({
       name: 'routeRefFrom',
       type: 'string',
-      description: 'Matches a route document `from` for distance lookup.',
+      description:
+        'Matches a route document `from` for distance lookup. Also decides which page the homepage card links to: set it only on the main page for a topic.',
+    }),
+    defineField({
+      name: 'geo',
+      title: 'Coordinates',
+      type: 'object',
+      description:
+        'Optional. WGS84 of the attraction, emitted as schema.org geo. Fill ONLY after verifying on OpenStreetMap; never guess.',
+      fields: [
+        defineField({ name: 'lat', type: 'number' }),
+        defineField({ name: 'lng', type: 'number' }),
+      ],
     }),
     defineField({
       name: 'activityName',
       type: 'string',
-      description: 'Matches an activity document `name` (things-to-do child pages).',
+      description:
+        'Matches an activity document `name` (things-to-do child pages). Also decides which page the homepage card links to: set it only on the main page for a topic.',
     }),
     defineField({
       name: 'stayKind',
       type: 'string',
-      description: 'Matches a stay document `kind` (stays child pages).',
+      description:
+        'Matches a stay document `kind` (stays child pages). Also decides which page the homepage card links to: set it only on the main page for a topic.',
     }),
     defineField({
       name: 'cardImage',

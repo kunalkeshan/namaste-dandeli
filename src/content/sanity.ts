@@ -16,6 +16,19 @@ import { createImageUrlBuilder } from '@sanity/image-url';
 const projectId = import.meta.env.SANITY_PROJECT_ID ?? 'krbamcti';
 const dataset = import.meta.env.SANITY_DATASET ?? 'production';
 
+/**
+ * Local draft preview, never production.
+ *
+ * `pnpm preview:drafts` builds with SANITY_PREVIEW_DRAFTS=1 and the
+ * CLI's own session token, so an editor can see unpublished drafts
+ * rendered as real pages before publishing. It is refused on a Vercel
+ * production build: a draft must never reach the live site, whatever
+ * environment variables someone sets by mistake.
+ */
+const previewDrafts =
+  import.meta.env.SANITY_PREVIEW_DRAFTS === '1' &&
+  import.meta.env.VERCEL_ENV !== 'production';
+
 export const client = createClient({
   projectId,
   dataset,
@@ -23,10 +36,13 @@ export const client = createClient({
   // change behaviour without a commit.
   apiVersion: '2026-11-05',
   // Builds are infrequent and must never serve stale content, so skip
-  // the CDN. The dataset is public, so no token is required.
+  // the CDN. The dataset is public, so no token is required to read it.
   useCdn: false,
   // Drafts must never reach a production build.
-  perspective: 'published',
+  perspective: previewDrafts ? 'drafts' : 'published',
+  ...(previewDrafts && import.meta.env.SANITY_API_READ_TOKEN
+    ? { token: import.meta.env.SANITY_API_READ_TOKEN }
+    : {}),
 });
 
 const builder = createImageUrlBuilder({ projectId, dataset });

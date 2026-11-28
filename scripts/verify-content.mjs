@@ -271,6 +271,29 @@ if (tooStrong.length) {
   ok('forest texture', `faint (max ${Math.max(...texMatches, ...texUses, 0)})`);
 }
 
+/* 6b. Every shipped SVG must be well-formed XML ---------------------
+   favicon.svg once carried a comment containing "--", which XML
+   forbids. Browsers fell back to the .ico so the tab looked fine, but
+   Google's favicon crawler skipped the file and kept showing Astro's
+   starter icon in search results. Catch it at build time. */
+{
+  const svgs = readdirSync('public').filter((f) => f.endsWith('.svg'));
+  const stripped = (s) => s.replace(/<!--[\s\S]*?-->/g, (c) => c);
+  const bad = [];
+  for (const f of svgs) {
+    const src = stripped(readFileSync(join('public', f), 'utf8'));
+    for (const m of src.matchAll(/<!--([\s\S]*?)-->/g)) {
+      if (m[1].includes('--') || m[1].endsWith('-'))
+        bad.push(`${f} (comment contains "--")`);
+    }
+    if (!/^\s*(<\?xml[^>]*\?>\s*)?(<!--[\s\S]*?-->\s*)*<svg[\s>]/.test(src)) {
+      bad.push(`${f} (does not start with <svg>)`);
+    }
+  }
+  if (bad.length) fail('svg well-formed', bad.join('; '));
+  else ok('svg well-formed', `${svgs.length} file(s)`);
+}
+
 /* 7. og:image must point at a file that actually exists -----------
    This check previously only asserted the file was on disk, which
    passed locally while production advertised og:image at a domain
@@ -285,7 +308,10 @@ if (!ogMatch) {
   const path = url.replace(/^https?:\/\/[^/]+/, '');
   const origin = url.slice(0, url.length - path.length);
 
-  if (!existsSync(join(DIST, path))) {
+  // A page's own hero is served from Sanity's CDN, not from dist/.
+  if (/^https:\/\/cdn\.sanity\.io\//.test(url)) {
+    /* ok: external by design */
+  } else if (!existsSync(join(DIST, path))) {
     fail('og:image', `declared as ${url} but ${path} is not in dist/`);
   } else if (
     origin &&

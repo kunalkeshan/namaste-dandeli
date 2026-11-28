@@ -1,7 +1,7 @@
 import { defineArrayMember, defineType } from 'sanity';
 
 /**
- * Rich text, for legal prose only.
+ * Rich text: legal pages, and the long-form guide body on marketing pages.
  *
  * THE HEADING CONTRACT: a Heading 1 here renders as an `<h2>` on the
  * page. Every legal page already has an `<h1>` — the document's own
@@ -53,7 +53,13 @@ export const blockContent = defineType({
                 title: 'URL',
                 name: 'href',
                 type: 'url',
-                validation: (Rule) => Rule.required(),
+                // Relative allowed: marketing guides link to sibling pages
+                // such as /things-to-do/white-water-rafting.
+                validation: (Rule) =>
+                  Rule.required().uri({
+                    allowRelative: true,
+                    scheme: ['http', 'https', 'tel', 'mailto'],
+                  }),
               },
             ],
           },

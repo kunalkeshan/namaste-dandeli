@@ -26,7 +26,8 @@
     "studio:extract": "pnpm --dir studio extract",
     "studio:typegen": "pnpm studio:extract && sanity typegen generate",
     "studio:deploy": "pnpm --dir studio deploy",
-    "icons": "node scripts/render-icons.mjs"
+    "icons": "node scripts/render-icons.mjs",
+    "preview:drafts": "cd studio && pnpm exec sanity exec preview-drafts.mjs --with-user-token"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.4",
