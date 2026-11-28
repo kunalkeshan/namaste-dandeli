@@ -86,6 +86,12 @@ These are not website changes:
 
 **Done:** OG card checked in WhatsApp.
 
+## SEO depth pass (28 Nov 2026)
+
+Drafts are in Sanity, not live. Follow `docs/seo-route-verification.md`
+(publish order matters: publish `/things-to-do/sykes-point` before deploying
+the redirect). Preview drafts locally with `pnpm preview:drafts`.
+
 ## Ongoing
 
 | When                            | Do                                                                     |

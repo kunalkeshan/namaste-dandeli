@@ -6,6 +6,7 @@
  * the adapter is the real gate.
  */
 import type { Img } from './sanity';
+import type { LegalBlock } from './legal';
 
 export interface FaqItem {
   question: string;
@@ -32,6 +33,17 @@ export interface RouteStop {
   promoteSlug?: string;
 }
 
+export interface QuickFact {
+  label: string;
+  value: string;
+}
+
+export interface RelatedPage {
+  section: 'things-to-do' | 'routes' | 'stays';
+  slug: string;
+  label?: string;
+}
+
 export interface MarketingPage {
   section: 'things-to-do' | 'routes' | 'stays';
   slug: string;
@@ -41,6 +53,20 @@ export interface MarketingPage {
   eyebrow?: string;
   lede: string;
   sections: PageSection[];
+  quickFacts: QuickFact[];
+  /** Long-form guide, Portable Text. Headings render shifted down one level. */
+  body: LegalBlock[];
+  relatedPages: RelatedPage[];
+  /** Optional editor-set labels; the component keeps a plain default. */
+  quickFactsHeading?: string;
+  relatedHeading?: string;
+  /** schema.org serviceType for route pages, e.g. "Airport transfer". Omitted when blank. */
+  serviceType?: string;
+  /** Verified WGS84 coordinates; emitted as schema.org geo only when both exist. */
+  geo?: { lat: number; lng: number };
+  /** Sanity _updatedAt / _createdAt, ISO 8601 — feeds sitemap lastmod and Article dates. */
+  updatedAt?: string;
+  createdAt?: string;
   faqs: FaqItem[];
   quotes: PageQuote[];
   whatsappMessage: string;
@@ -56,31 +82,6 @@ export interface MarketingPage {
   blocker?: string;
 }
 
-/** Homepage activity name → marketing slug (published pages only). */
-export const ACTIVITY_MARKETING_SLUG: Record<string, string> = {
-  'White water rafting': 'white-water-rafting',
-  'Jungle safari': 'jungle-safari',
-  'Coracle ride': 'coracle-ride',
-  Birdwatching: 'birdwatching',
-  'Syntheri Rocks': 'syntheri-rocks',
-  'Supa Dam & Sykes Point': 'supa-dam-sykes-point',
-};
-
-export const ROUTE_MARKETING_SLUG: Record<string, string> = {
-  'Hubballi Airport (HBX)': 'hubballi-airport',
-  'Hubballi city & station': 'hubballi-city',
-  'Alnavar Junction': 'alnavar-junction',
-  'Londa Junction': 'londa-junction',
-  'Belagavi Airport (IXG)': 'belagavi-airport',
-  'Dabolim Airport, Goa (GOI)': 'dabolim-goa',
-};
-
-export const STAY_MARKETING_SLUG: Record<string, string> = {
-  'On the river': 'on-the-river',
-  'In the trees': 'in-the-trees',
-  'Pool & family': 'pool-and-family',
-};
-
 export function marketingChildUrl(
   published: MarketingPage[],
   section: MarketingSection,
@@ -90,28 +91,43 @@ export function marketingChildUrl(
   return hit ? marketingPath(hit) : null;
 }
 
+/**
+ * Homepage cards link to a page by its Sanity join key, never by a
+ * name→slug table in code. An editor who publishes a new page and sets
+ * `activityName` / `routeRefFrom` / `stayKind` gets the link with no
+ * deploy. If two published pages share a key, the first by slug wins,
+ * so only a topic's main page should set it.
+ */
+const childLink = (
+  published: MarketingPage[],
+  section: MarketingSection,
+  match: (p: MarketingPage) => boolean,
+): string | null => {
+  const hit = published.find(
+    (p) => p.section === section && p.slug !== 'hub' && match(p),
+  );
+  return hit ? marketingPath(hit) : null;
+};
+
 export function marketingActivityUrl(
   published: MarketingPage[],
   activityName: string,
 ): string | null {
-  const slug = ACTIVITY_MARKETING_SLUG[activityName];
-  return slug ? marketingChildUrl(published, 'things-to-do', slug) : null;
+  return childLink(published, 'things-to-do', (p) => p.activityName === activityName);
 }
 
 export function marketingRouteUrl(
   published: MarketingPage[],
   from: string,
 ): string | null {
-  const slug = ROUTE_MARKETING_SLUG[from];
-  return slug ? marketingChildUrl(published, 'routes', slug) : null;
+  return childLink(published, 'routes', (p) => p.routeRefFrom === from);
 }
 
 export function marketingStayUrl(
   published: MarketingPage[],
   kind: string,
 ): string | null {
-  const slug = STAY_MARKETING_SLUG[kind];
-  return slug ? marketingChildUrl(published, 'stays', slug) : null;
+  return childLink(published, 'stays', (p) => p.stayKind === kind);
 }
 
 export type MarketingSection = MarketingPage['section'];

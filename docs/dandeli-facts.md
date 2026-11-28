@@ -27,6 +27,18 @@ sources with instructions to default to REFUTED when unconfirmed.
 | Airport codes **HBX / IXG / GOI / GOX**; **Dabolim (GOI) is closer than Mopa (GOX)**                                | verified — many sites get this backwards                                                     |
 | **Hubballi** and **Belagavi** are the official names (renamed 2014)                                                 | verified                                                                                     |
 
+### Supa Dam (approved 2026-11-28; each needs 2+ independent sources)
+
+| Fact                                                                                    | Sources                        |
+| --------------------------------------------------------------------------------------- | ------------------------------ |
+| On the Kali at Ganeshgudi, Joida taluk, Uttara Kannada; ~1 km from Ganeshgudi bus stand | Wikipedia, trawell, others     |
+| Concrete gravity dam, 101 m high, 332 m long, 3 radial gates of 15 × 10 m               | Wikipedia, trawell, competitor |
+| Owned and operated by KPCL; built by Hindustan Steel Works Construction                 | Wikipedia, power-technology    |
+| Powerhouse 2 × 50 MW (100 MW) Francis; construction began 1974; commissioned 1985       | Wikipedia, power-technology    |
+| Catchment 1,057 km²; reservoir ≈ 4,178 million m³ (say "about 4.2 billion m³")          | Wikipedia, trawell, power-tech |
+| Kalinadi project 1,180 MW total incl. 810 MW Nagjhari powerhouse                        | Wikipedia and others           |
+| Dam interior restricted (KPCL); public view from the bridge over the Kali               | trawell, dandelidays, others   |
+
 ---
 
 ## ❌ REJECTED — do not publish
@@ -42,6 +54,10 @@ sources with instructions to default to REFUTED when unconfirmed.
 | **"Place is closed or not here" on his Google listing** | **A misreading by me.** That is the label on Maps' own _Suggest an edit_ menu and appears on every listing. His profile is healthy                          |
 | **`@astrojs/tailwind` is deprecated**                   | Not deprecated — it is the supported Tailwind-3 legacy path. The quote cited from Astro's docs does not appear on that page                                 |
 | **Tiger reserve area as a precise figure**              | Sources genuinely conflict (1,345 km² vs ~815 km² for the core). Say "over 1,300 sq km" or omit                                                             |
+| **Supa Dam capacity in TMC ft (145 vs 147)**            | Sources disagree. Use ≈ 4.2 billion m³ only                                                                                                                 |
+| **"Suparulu = God of Forests"** (Supa name origin)      | Single competitor source                                                                                                                                    |
+| **"Tallest dam in Karnataka"**                          | Single, contestable source                                                                                                                                  |
+| **Boating at Supa Dam**                                 | Competitor claims it; another source says there is none                                                                                                     |
 | **Dudhsagar Falls as a simple Dandeli day trip**        | It is in Goa with tightly controlled access. High risk of misleading a customer                                                                             |
 
 ---
@@ -52,6 +68,9 @@ sources with instructions to default to REFUTED when unconfirmed.
   site says Kulgi, ₹600. Both gates exist. The 6–8 AM / 4–6 PM slots are well sourced.
 - **The Alnavar–Dandeli DEMU train** — one source reports a relaunch in Feb 2026 to
   Ambewadi station. Unverified, and it would change his pickup business. Omit entirely.
+- **Supa Dam: "opened 1987", entry fee, coordinates, km from Dandeli.** One source each, or
+  sources disagree. Measure the distance on the road; verify coordinates on OSM before `geo`.
+- **Sykes Point permission process** (office, ID, photography). One aggregator source only.
 - **Further outstation fares** (Goa week, Gokarna, Mysore–Ooty) — not on the page as
   fixed numbers; plan together on the phone.
 

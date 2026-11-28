@@ -79,12 +79,21 @@ export const CONTENT_QUERY = defineQuery(`{
     section, slug, published, blocker,
     title, description, pageTitle, eyebrow, lede,
     sections[]{ heading, body },
+    quickFacts[]{ label, value },
+    // Projected WHOLE, like a legal body: a sub-projection that forgot
+    // markDefs would silently drop every link href.
+    body,
+    relatedPages[]{ section, slug, label },
     faqs[]{ question, answer },
     quotes[]{ author, text, pull, dateLabel },
     whatsappMessage, enquiryTopic,
     "heroImage": heroImage ${IMG},
     "cardImage": cardImage ${IMG},
     routeStops[]{ name, note, lat, lng, promoteSlug },
-    routeRefFrom, activityName, stayKind, alongTheWay
+    geo{ lat, lng },
+    quickFactsHeading, relatedHeading, serviceType,
+    routeRefFrom, activityName, stayKind, alongTheWay,
+    "updatedAt": _updatedAt,
+    "createdAt": _createdAt
   }
 }`);

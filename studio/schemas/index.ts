@@ -5,6 +5,8 @@ import { faqItem } from './objects/faqItem';
 import { pageSection } from './objects/pageSection';
 import { pageQuote } from './objects/pageQuote';
 import { routeStop } from './objects/routeStop';
+import { quickFact } from './objects/quickFact';
+import { relatedPage } from './objects/relatedPage';
 import { siteSettings } from './documents/siteSettings';
 import { legalPage } from './documents/legalPage';
 import { marketingPage } from './documents/marketingPage';
@@ -20,6 +22,8 @@ export const schemaTypes = [
   pageSection,
   pageQuote,
   routeStop,
+  quickFact,
+  relatedPage,
   siteSettings,
   vehicle,
   activity,

@@ -39,6 +39,7 @@ pnpm og               # regenerate og.jpg — self-contained; runs inside `pnpm 
 pnpm icons            # regenerate every raster icon from public/favicon.svg
 
 pnpm dev:site         # Astro only, without the Studio
+pnpm preview:drafts   # local build INCLUDING unpublished Sanity drafts (refused on Vercel production)
 pnpm dev:studio       # Studio only (localhost:3333)
 pnpm studio:deploy    # deploy the Studio to *.sanity.studio
 
@@ -263,6 +264,17 @@ wrong, and two were fabricated by research agents on this very project.
   forget. `method` and `placement` must also be registered as event-scoped custom
   dimensions in the GA4 UI or their values never reach reports — and registration
   is not retroactive. See `docs/launch-runbook.md`.
+- **Content is Sanity, never code.** Irshad edits from his phone. Homepage links
+  resolve from each page's `activityName` / `routeRefFrom` / `stayKind` field, not a
+  slug table; guide text is the Portable Text `body`; headings, quick facts, related
+  links, geo and `serviceType` are fields. A new SEO page needs no deploy.
+- **Never write SEO copy straight to production.** Seed `drafts.*` only
+  (`scripts/seed-seo-depth.mjs`); the build reads the published perspective. Every
+  Supa Dam figure comes from the ledger in `docs/dandeli-facts.md`.
+- **Sitemap `lastmod` is Sanity `_updatedAt`**, fetched at config time
+  (`src/config/sitemap-lastmod.mjs`). It fails closed; never invent a date.
+- **Every `public/*.svg` must be valid XML.** A `--` in a comment made
+  `favicon.svg` unparseable and Google kept Astro's starter icon. `verify-content` gates it.
 - Do not reorganise `src/` or rename components unprompted.
 - Do not add dependencies without approval.
 

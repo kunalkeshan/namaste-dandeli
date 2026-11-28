@@ -34,6 +34,8 @@ const TARGETS = [
   { file: 'public/apple-touch-icon.png', size: 180 }, // iOS home screen
   { file: 'public/icon.png', size: 512 }, // Android / PWA / manifest
   { file: 'public/icon-192.png', size: 192 }, // Android launcher
+  // Google's favicon crawler wants a multiple of 48px
+  { file: 'public/favicon-48x48.png', size: 48 },
 ];
 
 /** The .ico carries the small sizes browsers pick for a tab. */
