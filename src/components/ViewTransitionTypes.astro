@@ -1,0 +1,49 @@
+---
+/**
+ * Tags each cross-document View Transition with a direction, so the CSS
+ * in styles/view-transitions.css can animate "deeper" and "shallower"
+ * moves differently. Transition types are not carried across the
+ * navigation, so the same classification runs on both sides:
+ * `pageswap` (outgoing page) and `pagereveal` (incoming page).
+ *
+ * Without this script the default fade still works; this only refines
+ * it. Same-path navigations are skipped. The result is mirrored on
+ * <html data-vt-types> to make the choice inspectable.
+ */
+---
+
+<script is:inline>
+  (() => {
+    const path = (u) => new URL(u).pathname.replace(/\/+$/, '') || '/';
+    const depth = (p) => (p === '/' ? 0 : p.split('/').length - 1);
+    const classify = (a) => {
+      if (!a || !a.from || !a.entry) return null;
+      const from = path(a.from.url);
+      const to = path(a.entry.url);
+      if (from === to) return null;
+      const types = [
+        depth(to) > depth(from)
+          ? 'deeper'
+          : depth(to) < depth(from)
+            ? 'shallower'
+            : 'lateral',
+      ];
+      if (a.navigationType === 'traverse')
+        types.push(a.entry.index < a.from.index ? 'history-back' : 'history-forward');
+      return types;
+    };
+    const apply = (vt, activation) => {
+      const types = classify(activation);
+      if (!types) return vt.skipTransition();
+      types.forEach((t) => vt.types.add(t));
+      document.documentElement.dataset.vtTypes = types.join(' ');
+    };
+    addEventListener('pageswap', (e) => {
+      if (e.viewTransition) apply(e.viewTransition, e.activation);
+    });
+    addEventListener('pagereveal', (e) => {
+      if (e.viewTransition && window.navigation)
+        apply(e.viewTransition, navigation.activation);
+    });
+  })();
+</script>

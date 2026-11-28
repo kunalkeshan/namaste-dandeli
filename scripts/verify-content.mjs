@@ -112,6 +112,7 @@ for (const [, attrs, body] of scripts) {
   const isEnquiry = body.includes('data-enquiry-ready');
   const isRouteMap = body.includes('data-route-map-ready');
   const isFaqAccordion = body.includes('data-faq-accordion-ready');
+  const isVtTypes = body.includes('vtTypes') && body.includes('pageswap');
   if (
     isJsonLd ||
     isMotion ||
@@ -119,7 +120,8 @@ for (const [, attrs, body] of scripts) {
     isGtagInline ||
     isEnquiry ||
     isRouteMap ||
-    isFaqAccordion
+    isFaqAccordion ||
+    isVtTypes
   )
     continue;
   const where = attrs.trim() || body.trim().slice(0, 60);

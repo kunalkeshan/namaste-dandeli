@@ -247,7 +247,8 @@ wrong, and two were fabricated by research agents on this very project.
   marketing hub/detail pages may load Flatpickr** in `EnquiryHandoff.astro` for the
   date-range hand-off — the sanctioned page-level JS besides Motion and analytics.
   See `RoutesMapScript.astro`, `EnquiryHandoff.astro`, and `docs/deploy-on-publish.md`.
-  Every other route stays zero separate `.js` files. Check with `pnpm verify:content`,
+  Every other route stays zero separate `.js` files. `ViewTransitionTypes.astro` (inline, in `<head>`) is the one
+  further script: it tags cross-document View Transitions deeper/shallower. Check with `pnpm verify:content`,
   which now also **audits every `<script>` tag** in the built HTML — the `.js`
   file count alone could not see a third-party tag, since one is never written to
   `dist/`. Each script must be accounted for by name: the JSON-LD block, the

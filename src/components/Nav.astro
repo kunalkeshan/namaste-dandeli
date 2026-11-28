@@ -18,7 +18,12 @@ const { site, copy } = await getContent();
 const links = copy.nav.links;
 ---
 
-<nav id="nav" data-nav class="group/nav fixed inset-x-0 top-0 z-50 will-change-transform">
+<nav
+  id="nav"
+  data-nav
+  class="group/nav fixed inset-x-0 top-0 z-50 will-change-transform"
+  style="view-transition-name:site-nav"
+>
   <!-- The background is its own layer so the state change is a pure
        opacity cross-fade: no layout, no paint of the bar contents,
        and the blur is always mounted rather than animated on. -->

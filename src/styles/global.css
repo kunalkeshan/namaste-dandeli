@@ -1,5 +1,6 @@
 @import 'tailwindcss';
 @plugin "@tailwindcss/typography";
+@import './view-transitions.css';
 
 /* ---------------------------------------------------------------
    Namaste Dandeli — design tokens

@@ -9,7 +9,10 @@ const { site, copy } = await getContent();
   class="pointer-events-none fixed inset-x-0 bottom-0 z-40 flex justify-center p-3 pb-[calc(0.75rem+env(safe-area-inset-bottom))] md:hidden"
   aria-hidden="false"
 >
-  <div class="pointer-events-auto flex w-full max-w-md gap-2 rounded-2xl border border-primary/10 bg-background/95 p-2 shadow-lg backdrop-blur">
+  <div
+    style="view-transition-name:sticky-cta"
+    class="pointer-events-auto flex w-full max-w-md gap-2 rounded-2xl border border-primary/10 bg-background/95 p-2 shadow-lg backdrop-blur"
+  >
     <a
       href={telLink()}
       data-track="call"

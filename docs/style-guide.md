@@ -88,6 +88,25 @@ chips and nothing else.
 `prefers-reduced-motion` stops all of it: nothing hidden, marquee halted, transitions
 instant.
 
+### Page transitions (cross-document View Transitions)
+
+CSS-only, in `src/styles/view-transitions.css`; no `ClientRouter`, so every page stays a
+full load and the other scripts keep initialising. Unsupported browsers navigate normally.
+
+| Move                        | Effect                                          |
+| --------------------------- | ----------------------------------------------- |
+| any page change             | root cross-dissolve, 120ms                      |
+| card title ↔ page heading   | shared-element morph, 280ms, in-out-strong      |
+| hero photo / map → its card | morph on BACK only (`shallower`/`history-back`) |
+| nav bar, mobile sticky CTA  | own groups (`site-nav`, `sticky-cta`)           |
+
+Direction comes from `ViewTransitionTypes.astro` (the one allow-listed script). Card and
+destination share names from `vtTitle()` / `vtImg()` in `src/lib/view-transition.ts`
+(`vt-title-<path>`, `vt-img-<path>`); names must be unique per page. Images carry the name
+in `--vt-name`, and CSS applies it only on the way back. Reduced motion: the `@view-transition` rule is not emitted.
+Moving to `ClientRouter` later means re-initialising Motion, FAQ, Leaflet and Flatpickr on
+`astro:page-load`, sending GA `page_view`, and rewriting the `verify-content` script audit.
+
 ---
 
 ## Components

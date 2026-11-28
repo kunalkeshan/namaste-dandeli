@@ -6,13 +6,16 @@
 import RouteMap from './RouteMap.astro';
 import type { RouteStop } from '../content';
 import { withCoordinates } from '../lib/route-map';
+import { vtImg } from '../lib/view-transition';
 
 interface Props {
   stops: RouteStop[];
   variant?: 'detail' | 'card';
   mapId: string;
+  /** Destination path; the card and detail map share a name derived from it. */
+  transitionPath?: string;
 }
-const { stops, variant = 'detail', mapId } = Astro.props;
+const { stops, variant = 'detail', mapId, transitionPath } = Astro.props;
 
 const plotted = withCoordinates(stops);
 if (plotted.length < 2) return null;
@@ -37,6 +40,7 @@ const payload = plotted.map((s) => ({
     class:list={['route-map-shell', height]}
     data-route-map
     data-map-id={mapId}
+    {...vtImg(transitionPath)}
     data-variant={variant}
     data-stops={JSON.stringify(payload)}
   >

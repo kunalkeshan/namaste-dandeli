@@ -174,6 +174,8 @@ const distanceLine =
       title={page.pageTitle}
       lede={page.lede}
       image={page.heroImage}
+      transitionPath={Astro.url.pathname}
+      morphImage={page.section !== 'routes'}
     />
     <RiverDivider from="deep" to="bg" />
     <div class="bg-background pb-12 md:pb-10">
@@ -211,6 +213,7 @@ const distanceLine =
               stops={page.routeStops}
               variant="detail"
               mapId={`route-detail-${page.slug}`}
+              transitionPath={Astro.url.pathname}
             />
           )}
         {children && children.length > 0 && (
