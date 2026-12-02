@@ -73,6 +73,8 @@ export interface MarketingPage {
   enquiryTopic: string;
   heroImage: Img | null;
   cardImage: Img | null;
+  /** Carousel photographs for this page, in order. */
+  gallery: Img[];
   routeStops: RouteStop[];
   /** Matches route.from on a route document for distance lookup. */
   routeRefFrom?: string;

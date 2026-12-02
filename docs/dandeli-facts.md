@@ -56,7 +56,19 @@ sources with instructions to default to REFUTED when unconfirmed.
 Left OUT on purpose (single source, or sources disagree): any price, entry fee, timing or
 opening hours; Supa Dam capacity in TMC ft (145 vs 147); the Sathodi distance from Yellapur
 (27 vs 32 km); Kavala step counts; a Kali Tiger Reserve area summing the two core parks.
-Note: the "Goa 130 km / 3h23m" rejection below stands; the measured value is 140 km / 2 hr 22.
+Note: the "Goa 130 km / 3h23m" rejection below stands.
+
+### Route endpoints and measurements (re-done 2026-12-03)
+
+The earlier distances were measured against wrong coordinates (Dandeli bus stand ~2 km off,
+"Dharwad" ~48 km south of the town, Londa Junction ~5 km off). Correct points now live in
+`scripts/route-points.mjs`, each cross-checked against OpenStreetMap and Wikipedia. Re-measured
+with two OSRM endpoints (they agree): Hubballi airport 66 km / 1 hr 10 min, Hubballi city &
+station 72 km / 1 hr 12, Alnavar 36 km / 35 min, Londa 37 km / 38 min, Belagavi airport
+99 km / 1 hr 32, Dabolim 143 km / 2 hr 25, Mopa 171 km / 2 hr 30, Dharwad 55 km / 53 min
+(web sources independently say Dharwad–Dandeli is ~56 km via Haliyal). Mopa airport opened
+for domestic flights on 5 January 2023 (Wikipedia, PIB). **Never hard-code a distance in copy
+without regenerating from `scripts/seo-content-routes-2.mjs` (`MEASURED`).**
 
 ---
 

@@ -11,7 +11,16 @@
 import { writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
-import { pages, THINGS_ORDER, ACTIVITY_ORDER } from './seo-content-guides.mjs';
+import {
+  pages as guidePages,
+  THINGS_ORDER,
+  ACTIVITY_ORDER,
+  MEDIA,
+  g,
+} from './seo-content-guides.mjs';
+import { pages as routePages } from './seo-content-routes-2.mjs';
+
+const pages = [...guidePages, ...routePages];
 
 const DRY = process.argv.includes('--dry-run');
 const PROJECT = process.env.SANITY_PROJECT_ID ?? 'krbamcti';
@@ -28,7 +37,26 @@ async function live(id) {
   return (await res.json()).result;
 }
 
-const specs = new Map(pages.map((s) => [s.id, s]));
+// Several modules may touch the same document (e.g. the guide pass adds FAQs to
+// a route page and the route pass fixes its numbers). Compose them in order,
+// each seeing the previous result as its base, instead of letting the last win.
+const specs = new Map();
+for (const s of pages) {
+  const prev = specs.get(s.id);
+  if (!prev) {
+    specs.set(s.id, s);
+    continue;
+  }
+  const run = (spec, base) =>
+    typeof spec.fields === 'function' ? spec.fields(base) : spec.fields;
+  specs.set(s.id, {
+    ...prev,
+    fields: (base) => {
+      const a = run(prev, base);
+      return { ...a, ...run(s, { ...base, ...a }) };
+    },
+  });
+}
 // Ranks for pages/activities that are not otherwise touched.
 for (const slug of THINGS_ORDER) {
   const id =
@@ -52,6 +80,35 @@ for (const spec of specs.values()) {
     _id: `drafts.${spec.id}`,
     _type: spec.type ?? 'marketingPage',
   };
+  const media = doc.section === 'things-to-do' ? MEDIA[doc.slug] : undefined;
+  if (media) {
+    if (media.hero) doc.heroImage = g(media.hero);
+    if (media.card) doc.cardImage = g(media.card);
+    if (media.gallery) doc.gallery = media.gallery.map(g);
+  }
+  // Idempotence: the seed builds on LIVE docs, which already hold earlier
+  // appended sections. Keep each body block / related link once.
+  if (Array.isArray(doc.body)) {
+    const seen = new Set();
+    doc.body = doc.body.filter((b) => {
+      const sig =
+        b._type === 'imageWithMeta'
+          ? `img:${b.asset?._ref}`
+          : `${b.style ?? ''}|${b.listItem ?? ''}|${(b.children ?? []).map((c) => c.text).join('')}`;
+      if (seen.has(sig)) return false;
+      seen.add(sig);
+      return true;
+    });
+  }
+  if (Array.isArray(doc.relatedPages)) {
+    const seen = new Set();
+    doc.relatedPages = doc.relatedPages.filter((r) => {
+      const k = `${r.section}/${r.slug}`;
+      if (seen.has(k)) return false;
+      seen.add(k);
+      return true;
+    });
+  }
   if (doc._type === 'activity') {
     doc.orderRank = rank(ACTIVITY_ORDER.indexOf(spec.id));
   } else {

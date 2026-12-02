@@ -53,6 +53,9 @@ export const imageWithMeta = defineType({
           { title: 'CC BY-SA 4.0 — credit required', value: 'cc-by-sa-4.0' },
           { title: 'CC BY-SA 3.0 — credit required', value: 'cc-by-sa-3.0' },
           { title: 'CC BY 4.0 — credit required', value: 'cc-by-4.0' },
+          { title: 'CC BY 3.0 — credit required', value: 'cc-by-3.0' },
+          { title: 'CC BY 2.0 — credit required', value: 'cc-by-2.0' },
+          { title: 'CC BY-SA 2.0 — credit required', value: 'cc-by-sa-2.0' },
         ],
         layout: 'radio',
       },
@@ -78,9 +81,8 @@ export const imageWithMeta = defineType({
     Rule.custom((img: Record<string, unknown> | undefined) => {
       if (!img?.asset) return true;
       if (
-        (img.licence === 'cc-by-sa-4.0' ||
-          img.licence === 'cc-by-sa-3.0' ||
-          img.licence === 'cc-by-4.0') &&
+        typeof img.licence === 'string' &&
+        img.licence.startsWith('cc-by') &&
         !img.credit
       ) {
         return 'CC BY / CC BY-SA requires attribution. Add the credit, or the licence is breached.';

@@ -323,6 +323,7 @@ async function loadContent() {
       enquiryTopic: String(row.enquiryTopic ?? 'Dandeli trip'),
       heroImage: toImg(row.heroImage as never),
       cardImage: toImg(row.cardImage as never) ?? toImg(row.heroImage as never),
+      gallery: allImgs((row as { gallery?: unknown[] }).gallery),
       routeStops: (row.routeStops ?? []) as MarketingPage['routeStops'],
       routeRefFrom: row.routeRefFrom ? String(row.routeRefFrom) : undefined,
       activityName: row.activityName ? String(row.activityName) : undefined,

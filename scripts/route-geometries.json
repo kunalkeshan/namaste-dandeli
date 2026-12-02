@@ -11,246 +11,246 @@
       "_type": "routeStop",
       "_key": "pt1",
       "name": "_1",
-      "lat": 15.373045,
-      "lng": 75.076302
+      "lat": 15.365567,
+      "lng": 75.079923
     },
     {
       "_type": "routeStop",
       "_key": "pt2",
       "name": "_2",
-      "lat": 15.381151,
-      "lng": 75.078025
+      "lat": 15.361815,
+      "lng": 75.070602
     },
     {
       "_type": "routeStop",
       "_key": "pt3",
       "name": "_3",
-      "lat": 15.391632,
-      "lng": 75.080666
+      "lat": 15.360231,
+      "lng": 75.057983
     },
     {
       "_type": "routeStop",
       "_key": "pt4",
       "name": "_4",
-      "lat": 15.400202,
-      "lng": 75.077689
+      "lat": 15.359742,
+      "lng": 75.05089
     },
     {
       "_type": "routeStop",
       "_key": "pt5",
       "name": "_5",
-      "lat": 15.405751,
-      "lng": 75.067123
+      "lat": 15.359226,
+      "lng": 75.032163
     },
     {
       "_type": "routeStop",
       "_key": "pt6",
       "name": "_6",
-      "lat": 15.413134,
-      "lng": 75.057223
+      "lat": 15.366169,
+      "lng": 75.012004
     },
     {
       "_type": "routeStop",
       "_key": "pt7",
       "name": "_7",
-      "lat": 15.417818,
-      "lng": 75.044335
+      "lat": 15.370245,
+      "lng": 75.005867
     },
     {
       "_type": "routeStop",
       "_key": "pt8",
       "name": "_8",
-      "lat": 15.422022,
-      "lng": 75.036975
+      "lat": 15.382078,
+      "lng": 74.992356
     },
     {
       "_type": "routeStop",
       "_key": "pt9",
       "name": "_9",
-      "lat": 15.431645,
-      "lng": 75.026416
+      "lat": 15.384307,
+      "lng": 74.975274
     },
     {
       "_type": "routeStop",
       "_key": "pt10",
       "name": "_10",
-      "lat": 15.439485,
-      "lng": 75.017984
+      "lat": 15.39798,
+      "lng": 74.976684
     },
     {
       "_type": "routeStop",
       "_key": "pt11",
       "name": "_11",
-      "lat": 15.451472,
-      "lng": 75.010657
+      "lat": 15.409604,
+      "lng": 74.971013
     },
     {
       "_type": "routeStop",
       "_key": "pt12",
       "name": "_12",
-      "lat": 15.458721,
-      "lng": 75.007636
+      "lat": 15.415297,
+      "lng": 74.963069
     },
     {
       "_type": "routeStop",
       "_key": "pt13",
       "name": "_13",
-      "lat": 15.463859,
-      "lng": 74.992265
+      "lat": 15.394802,
+      "lng": 74.942885
     },
     {
       "_type": "routeStop",
       "_key": "pt14",
       "name": "_14",
-      "lat": 15.463762,
-      "lng": 74.980696
+      "lat": 15.38566,
+      "lng": 74.933008
     },
     {
       "_type": "routeStop",
       "_key": "pt15",
       "name": "_15",
-      "lat": 15.460026,
-      "lng": 74.964728
+      "lat": 15.373636,
+      "lng": 74.914054
     },
     {
       "_type": "routeStop",
       "_key": "pt16",
       "name": "_16",
-      "lat": 15.456146,
-      "lng": 74.931645
+      "lat": 15.351365,
+      "lng": 74.899685
     },
     {
       "_type": "routeStop",
       "_key": "pt17",
       "name": "_17",
-      "lat": 15.45065,
-      "lng": 74.911068
+      "lat": 15.353926,
+      "lng": 74.871932
     },
     {
       "_type": "routeStop",
       "_key": "pt18",
       "name": "_18",
-      "lat": 15.44041,
-      "lng": 74.885263
+      "lat": 15.347089,
+      "lng": 74.849909
     },
     {
       "_type": "routeStop",
       "_key": "pt19",
       "name": "_19",
-      "lat": 15.43972,
-      "lng": 74.85414
+      "lat": 15.350455,
+      "lng": 74.827377
     },
     {
       "_type": "routeStop",
       "_key": "pt20",
       "name": "_20",
-      "lat": 15.449644,
-      "lng": 74.821328
+      "lat": 15.346867,
+      "lng": 74.810152
     },
     {
       "_type": "routeStop",
       "_key": "pt21",
       "name": "_21",
-      "lat": 15.458491,
-      "lng": 74.77839
+      "lat": 15.339312,
+      "lng": 74.780975
     },
     {
       "_type": "routeStop",
       "_key": "pt22",
       "name": "_22",
-      "lat": 15.446748,
-      "lng": 74.722048
+      "lat": 15.332143,
+      "lng": 74.765349
     },
     {
       "_type": "routeStop",
       "_key": "pt23",
       "name": "_23",
-      "lat": 15.429168,
-      "lng": 74.698049
+      "lat": 15.33269,
+      "lng": 74.754469
     },
     {
       "_type": "routeStop",
       "_key": "pt24",
       "name": "_24",
-      "lat": 15.415821,
-      "lng": 74.680107
+      "lat": 15.329298,
+      "lng": 74.737799
     },
     {
       "_type": "routeStop",
       "_key": "pt25",
       "name": "_25",
-      "lat": 15.411366,
-      "lng": 74.666659
+      "lat": 15.328074,
+      "lng": 74.725154
     },
     {
       "_type": "routeStop",
       "_key": "pt26",
       "name": "_26",
-      "lat": 15.398062,
-      "lng": 74.654376
+      "lat": 15.325965,
+      "lng": 74.717034
     },
     {
       "_type": "routeStop",
       "_key": "pt27",
       "name": "_27",
-      "lat": 15.38896,
-      "lng": 74.651222
+      "lat": 15.312522,
+      "lng": 74.696674
     },
     {
       "_type": "routeStop",
       "_key": "pt28",
       "name": "_28",
-      "lat": 15.379526,
-      "lng": 74.639313
+      "lat": 15.306469,
+      "lng": 74.688328
     },
     {
       "_type": "routeStop",
       "_key": "pt29",
       "name": "_29",
-      "lat": 15.360656,
-      "lng": 74.633026
+      "lat": 15.291346,
+      "lng": 74.683997
     },
     {
       "_type": "routeStop",
       "_key": "pt30",
       "name": "_30",
-      "lat": 15.340937,
-      "lng": 74.618521
+      "lat": 15.281737,
+      "lng": 74.675681
     },
     {
       "_type": "routeStop",
       "_key": "pt31",
       "name": "_31",
-      "lat": 15.329379,
-      "lng": 74.609122
+      "lat": 15.271382,
+      "lng": 74.662241
     },
     {
       "_type": "routeStop",
       "_key": "pt32",
       "name": "_32",
-      "lat": 15.321185,
-      "lng": 74.602923
+      "lat": 15.259673,
+      "lng": 74.651015
     },
     {
       "_type": "routeStop",
       "_key": "pt33",
       "name": "_33",
-      "lat": 15.309483,
-      "lng": 74.607634
+      "lat": 15.250635,
+      "lng": 74.636402
     },
     {
       "_type": "routeStop",
       "_key": "pt34",
       "name": "_34",
-      "lat": 15.292849,
-      "lng": 74.61004
+      "lat": 15.248894,
+      "lng": 74.62952
     },
     {
       "_type": "routeStop",
       "_key": "pt35",
       "name": "Dandeli bus stand",
-      "lat": 15.267,
-      "lng": 74.618001,
+      "lat": 15.248114,
+      "lng": 74.622239,
       "note": "Schematic endpoint — not turn-by-turn navigation."
     }
   ],
@@ -259,253 +259,253 @@
       "_type": "routeStop",
       "_key": "pt0",
       "name": "Hubballi city & station",
-      "lat": 15.34728,
-      "lng": 75.159611
+      "lat": 15.349877,
+      "lng": 75.149055
     },
     {
       "_type": "routeStop",
       "_key": "pt1",
       "name": "_1",
-      "lat": 15.344959,
-      "lng": 75.151869
+      "lat": 15.352041,
+      "lng": 75.145913
     },
     {
       "_type": "routeStop",
       "_key": "pt2",
       "name": "_2",
-      "lat": 15.34574,
-      "lng": 75.143115
+      "lat": 15.350323,
+      "lng": 75.138828
     },
     {
       "_type": "routeStop",
       "_key": "pt3",
       "name": "_3",
-      "lat": 15.344614,
-      "lng": 75.137274
+      "lat": 15.347701,
+      "lng": 75.132202
     },
     {
       "_type": "routeStop",
       "_key": "pt4",
       "name": "_4",
-      "lat": 15.342657,
-      "lng": 75.128313
+      "lat": 15.337067,
+      "lng": 75.126776
     },
     {
       "_type": "routeStop",
       "_key": "pt5",
       "name": "_5",
-      "lat": 15.33478,
-      "lng": 75.123992
+      "lat": 15.330933,
+      "lng": 75.119987
     },
     {
       "_type": "routeStop",
       "_key": "pt6",
       "name": "_6",
-      "lat": 15.325739,
-      "lng": 75.115907
+      "lat": 15.322519,
+      "lng": 75.110618
     },
     {
       "_type": "routeStop",
       "_key": "pt7",
       "name": "_7",
-      "lat": 15.317968,
-      "lng": 75.103519
+      "lat": 15.316515,
+      "lng": 75.101749
     },
     {
       "_type": "routeStop",
       "_key": "pt8",
       "name": "_8",
-      "lat": 15.313795,
-      "lng": 75.098328
+      "lat": 15.312937,
+      "lng": 75.097072
     },
     {
       "_type": "routeStop",
       "_key": "pt9",
       "name": "_9",
-      "lat": 15.30772,
-      "lng": 75.090069
+      "lat": 15.304954,
+      "lng": 75.085113
     },
     {
       "_type": "routeStop",
       "_key": "pt10",
       "name": "_10",
-      "lat": 15.289607,
-      "lng": 75.065885
+      "lat": 15.287632,
+      "lng": 75.065107
     },
     {
       "_type": "routeStop",
       "_key": "pt11",
       "name": "_11",
-      "lat": 15.285294,
-      "lng": 75.05439
+      "lat": 15.286239,
+      "lng": 75.054156
     },
     {
       "_type": "routeStop",
       "_key": "pt12",
       "name": "_12",
-      "lat": 15.287234,
-      "lng": 75.045434
+      "lat": 15.287501,
+      "lng": 75.04627
     },
     {
       "_type": "routeStop",
       "_key": "pt13",
       "name": "_13",
-      "lat": 15.283232,
-      "lng": 75.034134
+      "lat": 15.283575,
+      "lng": 75.036498
     },
     {
       "_type": "routeStop",
       "_key": "pt14",
       "name": "_14",
-      "lat": 15.282098,
-      "lng": 75.009548
+      "lat": 15.281807,
+      "lng": 75.011007
     },
     {
       "_type": "routeStop",
       "_key": "pt15",
       "name": "_15",
-      "lat": 15.288354,
-      "lng": 74.973393
+      "lat": 15.282584,
+      "lng": 74.983942
     },
     {
       "_type": "routeStop",
       "_key": "pt16",
       "name": "_16",
-      "lat": 15.293467,
-      "lng": 74.945462
+      "lat": 15.291561,
+      "lng": 74.955687
     },
     {
       "_type": "routeStop",
       "_key": "pt17",
       "name": "_17",
-      "lat": 15.301606,
-      "lng": 74.920674
+      "lat": 15.29565,
+      "lng": 74.931799
     },
     {
       "_type": "routeStop",
       "_key": "pt18",
       "name": "_18",
-      "lat": 15.312969,
-      "lng": 74.913666
+      "lat": 15.309409,
+      "lng": 74.913483
     },
     {
       "_type": "routeStop",
       "_key": "pt19",
       "name": "_19",
-      "lat": 15.32272,
-      "lng": 74.902724
+      "lat": 15.315055,
+      "lng": 74.910683
     },
     {
       "_type": "routeStop",
       "_key": "pt20",
       "name": "_20",
-      "lat": 15.343494,
-      "lng": 74.890116
+      "lat": 15.327565,
+      "lng": 74.900617
     },
     {
       "_type": "routeStop",
       "_key": "pt21",
       "name": "_21",
-      "lat": 15.354531,
-      "lng": 74.862416
+      "lat": 15.350628,
+      "lng": 74.884172
     },
     {
       "_type": "routeStop",
       "_key": "pt22",
       "name": "_22",
-      "lat": 15.349996,
-      "lng": 74.830097
+      "lat": 15.348541,
+      "lng": 74.85382
     },
     {
       "_type": "routeStop",
       "_key": "pt23",
       "name": "_23",
-      "lat": 15.346893,
-      "lng": 74.801522
+      "lat": 15.350426,
+      "lng": 74.826501
     },
     {
       "_type": "routeStop",
       "_key": "pt24",
       "name": "_24",
-      "lat": 15.331718,
-      "lng": 74.768038
+      "lat": 15.347512,
+      "lng": 74.800141
     },
     {
       "_type": "routeStop",
       "_key": "pt25",
       "name": "_25",
-      "lat": 15.332641,
-      "lng": 74.75393
+      "lat": 15.331718,
+      "lng": 74.768038
     },
     {
       "_type": "routeStop",
       "_key": "pt26",
       "name": "_26",
-      "lat": 15.328341,
-      "lng": 74.729237
+      "lat": 15.332653,
+      "lng": 74.754058
     },
     {
       "_type": "routeStop",
       "_key": "pt27",
       "name": "_27",
-      "lat": 15.326067,
-      "lng": 74.717511
+      "lat": 15.329333,
+      "lng": 74.733728
     },
     {
       "_type": "routeStop",
       "_key": "pt28",
       "name": "_28",
-      "lat": 15.307562,
-      "lng": 74.691942
+      "lat": 15.326349,
+      "lng": 74.719092
     },
     {
       "_type": "routeStop",
       "_key": "pt29",
       "name": "_29",
-      "lat": 15.305329,
-      "lng": 74.67967
+      "lat": 15.312522,
+      "lng": 74.696674
     },
     {
       "_type": "routeStop",
       "_key": "pt30",
       "name": "_30",
-      "lat": 15.301388,
-      "lng": 74.667397
+      "lat": 15.301013,
+      "lng": 74.689061
     },
     {
       "_type": "routeStop",
       "_key": "pt31",
       "name": "_31",
-      "lat": 15.298957,
-      "lng": 74.657409
+      "lat": 15.283675,
+      "lng": 74.678009
     },
     {
       "_type": "routeStop",
       "_key": "pt32",
       "name": "_32",
-      "lat": 15.299553,
-      "lng": 74.63802
+      "lat": 15.271127,
+      "lng": 74.662079
     },
     {
       "_type": "routeStop",
       "_key": "pt33",
       "name": "_33",
-      "lat": 15.303673,
-      "lng": 74.622185
+      "lat": 15.254705,
+      "lng": 74.646836
     },
     {
       "_type": "routeStop",
       "_key": "pt34",
       "name": "_34",
-      "lat": 15.287966,
-      "lng": 74.610614
+      "lat": 15.24727,
+      "lng": 74.630067
     },
     {
       "_type": "routeStop",
       "_key": "pt35",
       "name": "Dandeli bus stand",
-      "lat": 15.267,
-      "lng": 74.618001,
+      "lat": 15.248114,
+      "lng": 74.622239,
       "note": "Schematic endpoint — not turn-by-turn navigation."
     }
   ],
@@ -514,253 +514,253 @@
       "_type": "routeStop",
       "_key": "pt0",
       "name": "Alnavar Junction",
-      "lat": 15.42663,
-      "lng": 74.739378
+      "lat": 15.424821,
+      "lng": 74.738342
     },
     {
       "_type": "routeStop",
       "_key": "pt1",
       "name": "_1",
-      "lat": 15.433435,
-      "lng": 74.739992
+      "lat": 15.429084,
+      "lng": 74.738844
     },
     {
       "_type": "routeStop",
       "_key": "pt2",
       "name": "_2",
-      "lat": 15.449262,
-      "lng": 74.737533
+      "lat": 15.446811,
+      "lng": 74.739111
     },
     {
       "_type": "routeStop",
       "_key": "pt3",
       "name": "_3",
-      "lat": 15.444461,
-      "lng": 74.720107
+      "lat": 15.446535,
+      "lng": 74.721824
     },
     {
       "_type": "routeStop",
       "_key": "pt4",
       "name": "_4",
-      "lat": 15.437103,
-      "lng": 74.703292
+      "lat": 15.437335,
+      "lng": 74.703581
     },
     {
       "_type": "routeStop",
       "_key": "pt5",
       "name": "_5",
-      "lat": 15.429321,
-      "lng": 74.698143
+      "lat": 15.429551,
+      "lng": 74.698191
     },
     {
       "_type": "routeStop",
       "_key": "pt6",
       "name": "_6",
-      "lat": 15.423925,
-      "lng": 74.694116
+      "lat": 15.424342,
+      "lng": 74.694371
     },
     {
       "_type": "routeStop",
       "_key": "pt7",
       "name": "_7",
-      "lat": 15.422024,
-      "lng": 74.685831
+      "lat": 15.420737,
+      "lng": 74.684023
     },
     {
       "_type": "routeStop",
       "_key": "pt8",
       "name": "_8",
-      "lat": 15.414417,
-      "lng": 74.676398
+      "lat": 15.414272,
+      "lng": 74.676079
     },
     {
       "_type": "routeStop",
       "_key": "pt9",
       "name": "_9",
-      "lat": 15.412515,
-      "lng": 74.671469
+      "lat": 15.412592,
+      "lng": 74.671256
     },
     {
       "_type": "routeStop",
       "_key": "pt10",
       "name": "_10",
-      "lat": 15.41216,
-      "lng": 74.668595
+      "lat": 15.411115,
+      "lng": 74.665846
     },
     {
       "_type": "routeStop",
       "_key": "pt11",
       "name": "_11",
-      "lat": 15.408271,
-      "lng": 74.663249
+      "lat": 15.405137,
+      "lng": 74.660084
     },
     {
       "_type": "routeStop",
       "_key": "pt12",
       "name": "_12",
-      "lat": 15.401714,
-      "lng": 74.656812
+      "lat": 15.399655,
+      "lng": 74.654269
     },
     {
       "_type": "routeStop",
       "_key": "pt13",
       "name": "_13",
-      "lat": 15.394608,
-      "lng": 74.655696
+      "lat": 15.392756,
+      "lng": 74.653582
     },
     {
       "_type": "routeStop",
       "_key": "pt14",
       "name": "_14",
-      "lat": 15.391804,
-      "lng": 74.652692
+      "lat": 15.390884,
+      "lng": 74.649849
     },
     {
       "_type": "routeStop",
       "_key": "pt15",
       "name": "_15",
-      "lat": 15.38928,
-      "lng": 74.650804
+      "lat": 15.388215,
+      "lng": 74.650836
     },
     {
       "_type": "routeStop",
       "_key": "pt16",
       "name": "_16",
-      "lat": 15.387636,
-      "lng": 74.650417
+      "lat": 15.387025,
+      "lng": 74.645686
     },
     {
       "_type": "routeStop",
       "_key": "pt17",
       "name": "_17",
-      "lat": 15.38567,
-      "lng": 74.643884
+      "lat": 15.378584,
+      "lng": 74.638777
     },
     {
       "_type": "routeStop",
       "_key": "pt18",
       "name": "_18",
-      "lat": 15.375057,
-      "lng": 74.637382
+      "lat": 15.365943,
+      "lng": 74.633273
     },
     {
       "_type": "routeStop",
       "_key": "pt19",
       "name": "_19",
-      "lat": 15.36435,
-      "lng": 74.632543
+      "lat": 15.361277,
+      "lng": 74.633391
     },
     {
       "_type": "routeStop",
       "_key": "pt20",
       "name": "_20",
-      "lat": 15.360884,
-      "lng": 74.633112
-    },
-    {
-      "_type": "routeStop",
-      "_key": "pt21",
-      "name": "_21",
       "lat": 15.355618,
       "lng": 74.632876
     },
     {
       "_type": "routeStop",
+      "_key": "pt21",
+      "name": "_21",
+      "lat": 15.346079,
+      "lng": 74.624722
+    },
+    {
+      "_type": "routeStop",
       "_key": "pt22",
       "name": "_22",
-      "lat": 15.347413,
-      "lng": 74.62602
+      "lat": 15.339395,
+      "lng": 74.616579
     },
     {
       "_type": "routeStop",
       "_key": "pt23",
       "name": "_23",
-      "lat": 15.339799,
-      "lng": 74.617469
+      "lat": 15.334687,
+      "lng": 74.611611
     },
     {
       "_type": "routeStop",
       "_key": "pt24",
       "name": "_24",
-      "lat": 15.335639,
-      "lng": 74.612706
+      "lat": 15.328769,
+      "lng": 74.608071
     },
     {
       "_type": "routeStop",
       "_key": "pt25",
       "name": "_25",
-      "lat": 15.329379,
-      "lng": 74.609122
+      "lat": 15.324128,
+      "lng": 74.603693
     },
     {
       "_type": "routeStop",
       "_key": "pt26",
       "name": "_26",
-      "lat": 15.324557,
-      "lng": 74.604358
+      "lat": 15.321613,
+      "lng": 74.602818
     },
     {
       "_type": "routeStop",
       "_key": "pt27",
       "name": "_27",
-      "lat": 15.323063,
-      "lng": 74.602763
+      "lat": 15.316426,
+      "lng": 74.604592
     },
     {
       "_type": "routeStop",
       "_key": "pt28",
       "name": "_28",
-      "lat": 15.318858,
-      "lng": 74.603933
+      "lat": 15.310693,
+      "lng": 74.606373
     },
     {
       "_type": "routeStop",
       "_key": "pt29",
       "name": "_29",
-      "lat": 15.312277,
-      "lng": 74.605676
+      "lat": 15.308282,
+      "lng": 74.60839
     },
     {
       "_type": "routeStop",
       "_key": "pt30",
       "name": "_30",
-      "lat": 15.3097,
-      "lng": 74.607398
+      "lat": 15.3034,
+      "lng": 74.609563
     },
     {
       "_type": "routeStop",
       "_key": "pt31",
       "name": "_31",
-      "lat": 15.306311,
-      "lng": 74.608846
+      "lat": 15.287277,
+      "lng": 74.610933
     },
     {
       "_type": "routeStop",
       "_key": "pt32",
       "name": "_32",
-      "lat": 15.30243,
-      "lng": 74.609556
+      "lat": 15.280528,
+      "lng": 74.615277
     },
     {
       "_type": "routeStop",
       "_key": "pt33",
       "name": "_33",
-      "lat": 15.286305,
-      "lng": 74.611966
+      "lat": 15.265321,
+      "lng": 74.618616
     },
     {
       "_type": "routeStop",
       "_key": "pt34",
       "name": "_34",
-      "lat": 15.278463,
-      "lng": 74.615011
+      "lat": 15.25243,
+      "lng": 74.623462
     },
     {
       "_type": "routeStop",
       "_key": "pt35",
       "name": "Dandeli bus stand",
-      "lat": 15.267,
-      "lng": 74.618001,
+      "lat": 15.248114,
+      "lng": 74.622239,
       "note": "Schematic endpoint — not turn-by-turn navigation."
     }
   ],
@@ -769,197 +769,197 @@
       "_type": "routeStop",
       "_key": "pt0",
       "name": "Londa Junction",
-      "lat": 15.409613,
-      "lng": 74.521061
+      "lat": 15.449118,
+      "lng": 74.495245
     },
     {
       "_type": "routeStop",
       "_key": "pt1",
       "name": "_1",
-      "lat": 15.406051,
-      "lng": 74.527112
+      "lat": 15.44468,
+      "lng": 74.487149
     },
     {
       "_type": "routeStop",
       "_key": "pt2",
       "name": "_2",
-      "lat": 15.397695,
-      "lng": 74.534365
+      "lat": 15.438293,
+      "lng": 74.486982
     },
     {
       "_type": "routeStop",
       "_key": "pt3",
       "name": "_3",
-      "lat": 15.392399,
-      "lng": 74.529575
+      "lat": 15.431256,
+      "lng": 74.491029
     },
     {
       "_type": "routeStop",
       "_key": "pt4",
       "name": "_4",
-      "lat": 15.387347,
-      "lng": 74.528647
+      "lat": 15.423364,
+      "lng": 74.490704
     },
     {
       "_type": "routeStop",
       "_key": "pt5",
       "name": "_5",
-      "lat": 15.382597,
-      "lng": 74.524461
+      "lat": 15.41649,
+      "lng": 74.494433
     },
     {
       "_type": "routeStop",
       "_key": "pt6",
       "name": "_6",
-      "lat": 15.376543,
-      "lng": 74.532307
+      "lat": 15.409746,
+      "lng": 74.49534
     },
     {
       "_type": "routeStop",
       "_key": "pt7",
       "name": "_7",
-      "lat": 15.372907,
-      "lng": 74.535238
+      "lat": 15.403808,
+      "lng": 74.492983
     },
     {
       "_type": "routeStop",
       "_key": "pt8",
       "name": "_8",
-      "lat": 15.367486,
-      "lng": 74.533372
+      "lat": 15.395334,
+      "lng": 74.491546
     },
     {
       "_type": "routeStop",
       "_key": "pt9",
       "name": "_9",
-      "lat": 15.360757,
-      "lng": 74.532066
+      "lat": 15.380296,
+      "lng": 74.493852
     },
     {
       "_type": "routeStop",
       "_key": "pt10",
       "name": "_10",
-      "lat": 15.35606,
-      "lng": 74.523944
+      "lat": 15.370211,
+      "lng": 74.489089
     },
     {
       "_type": "routeStop",
       "_key": "pt11",
       "name": "_11",
-      "lat": 15.349483,
-      "lng": 74.519643
+      "lat": 15.362889,
+      "lng": 74.498967
     },
     {
       "_type": "routeStop",
       "_key": "pt12",
       "name": "_12",
-      "lat": 15.343185,
-      "lng": 74.520076
+      "lat": 15.357915,
+      "lng": 74.502264
     },
     {
       "_type": "routeStop",
       "_key": "pt13",
       "name": "_13",
-      "lat": 15.342251,
-      "lng": 74.521057
+      "lat": 15.34218,
+      "lng": 74.502204
     },
     {
       "_type": "routeStop",
       "_key": "pt14",
       "name": "_14",
-      "lat": 15.339313,
-      "lng": 74.530896
+      "lat": 15.338044,
+      "lng": 74.51182
     },
     {
       "_type": "routeStop",
       "_key": "pt15",
       "name": "_15",
-      "lat": 15.33639,
-      "lng": 74.535413
+      "lat": 15.342265,
+      "lng": 74.518096
     },
     {
       "_type": "routeStop",
       "_key": "pt16",
       "name": "_16",
-      "lat": 15.335531,
-      "lng": 74.540128
+      "lat": 15.340409,
+      "lng": 74.527543
     },
     {
       "_type": "routeStop",
       "_key": "pt17",
       "name": "_17",
-      "lat": 15.330813,
-      "lng": 74.545685
+      "lat": 15.336395,
+      "lng": 74.534983
     },
     {
       "_type": "routeStop",
       "_key": "pt18",
       "name": "_18",
-      "lat": 15.329411,
-      "lng": 74.548877
+      "lat": 15.335329,
+      "lng": 74.540595
     },
     {
       "_type": "routeStop",
       "_key": "pt19",
       "name": "_19",
-      "lat": 15.328164,
-      "lng": 74.551028
+      "lat": 15.329649,
+      "lng": 74.546549
     },
     {
       "_type": "routeStop",
       "_key": "pt20",
       "name": "_20",
-      "lat": 15.328831,
-      "lng": 74.553297
+      "lat": 15.328981,
+      "lng": 74.549864
     },
     {
       "_type": "routeStop",
       "_key": "pt21",
       "name": "_21",
-      "lat": 15.326757,
-      "lng": 74.556178
+      "lat": 15.328516,
+      "lng": 74.552128
     },
     {
       "_type": "routeStop",
       "_key": "pt22",
       "name": "_22",
-      "lat": 15.325479,
-      "lng": 74.558125
+      "lat": 15.326782,
+      "lng": 74.555744
     },
     {
       "_type": "routeStop",
       "_key": "pt23",
       "name": "_23",
-      "lat": 15.32387,
-      "lng": 74.560019
+      "lat": 15.325479,
+      "lng": 74.558125
     },
     {
       "_type": "routeStop",
       "_key": "pt24",
       "name": "_24",
-      "lat": 15.321743,
-      "lng": 74.562235
+      "lat": 15.323238,
+      "lng": 74.560153
     },
     {
       "_type": "routeStop",
       "_key": "pt25",
       "name": "_25",
-      "lat": 15.318701,
-      "lng": 74.564901
+      "lat": 15.320103,
+      "lng": 74.56268
     },
     {
       "_type": "routeStop",
       "_key": "pt26",
       "name": "_26",
-      "lat": 15.317452,
-      "lng": 74.565799
+      "lat": 15.318259,
+      "lng": 74.565464
     },
     {
       "_type": "routeStop",
       "_key": "pt27",
       "name": "_27",
-      "lat": 15.316347,
-      "lng": 74.567712
+      "lat": 15.316184,
+      "lng": 74.567409
     },
     {
       "_type": "routeStop",
@@ -972,50 +972,50 @@
       "_type": "routeStop",
       "_key": "pt29",
       "name": "_29",
-      "lat": 15.308559,
-      "lng": 74.57597
+      "lat": 15.308589,
+      "lng": 74.577655
     },
     {
       "_type": "routeStop",
       "_key": "pt30",
       "name": "_30",
-      "lat": 15.310756,
-      "lng": 74.5855
+      "lat": 15.310131,
+      "lng": 74.588797
     },
     {
       "_type": "routeStop",
       "_key": "pt31",
       "name": "_31",
-      "lat": 15.305898,
-      "lng": 74.593539
+      "lat": 15.301335,
+      "lng": 74.596694
     },
     {
       "_type": "routeStop",
       "_key": "pt32",
       "name": "_32",
-      "lat": 15.299431,
-      "lng": 74.601393
+      "lat": 15.302533,
+      "lng": 74.608432
     },
     {
       "_type": "routeStop",
       "_key": "pt33",
       "name": "_33",
-      "lat": 15.30243,
-      "lng": 74.609556
-    },
-    {
-      "_type": "routeStop",
-      "_key": "pt34",
-      "name": "_34",
       "lat": 15.281237,
       "lng": 74.614926
     },
     {
       "_type": "routeStop",
+      "_key": "pt34",
+      "name": "_34",
+      "lat": 15.260768,
+      "lng": 74.620299
+    },
+    {
+      "_type": "routeStop",
       "_key": "pt35",
       "name": "Dandeli bus stand",
-      "lat": 15.267,
-      "lng": 74.618001,
+      "lat": 15.248114,
+      "lng": 74.622239,
       "note": "Schematic endpoint — not turn-by-turn navigation."
     }
   ],
@@ -1024,253 +1024,253 @@
       "_type": "routeStop",
       "_key": "pt0",
       "name": "Belagavi airport (IXG)",
-      "lat": 15.86261,
-      "lng": 74.619094
+      "lat": 15.860454,
+      "lng": 74.610552
     },
     {
       "_type": "routeStop",
       "_key": "pt1",
       "name": "_1",
-      "lat": 15.868118,
-      "lng": 74.610129
+      "lat": 15.867508,
+      "lng": 74.593087
     },
     {
       "_type": "routeStop",
       "_key": "pt2",
       "name": "_2",
-      "lat": 15.86512,
-      "lng": 74.584842
+      "lat": 15.858465,
+      "lng": 74.571076
     },
     {
       "_type": "routeStop",
       "_key": "pt3",
       "name": "_3",
-      "lat": 15.857686,
-      "lng": 74.558118
+      "lat": 15.85801,
+      "lng": 74.535664
     },
     {
       "_type": "routeStop",
       "_key": "pt4",
       "name": "_4",
-      "lat": 15.855207,
-      "lng": 74.533756
+      "lat": 15.861705,
+      "lng": 74.53093
     },
     {
       "_type": "routeStop",
       "_key": "pt5",
       "name": "_5",
-      "lat": 15.862822,
-      "lng": 74.524451
+      "lat": 15.856864,
+      "lng": 74.518326
     },
     {
       "_type": "routeStop",
       "_key": "pt6",
       "name": "_6",
-      "lat": 15.853231,
-      "lng": 74.515245
+      "lat": 15.84571,
+      "lng": 74.515373
     },
     {
       "_type": "routeStop",
       "_key": "pt7",
       "name": "_7",
-      "lat": 15.840418,
-      "lng": 74.509004
+      "lat": 15.826705,
+      "lng": 74.499033
     },
     {
       "_type": "routeStop",
       "_key": "pt8",
       "name": "_8",
-      "lat": 15.819623,
-      "lng": 74.493575
+      "lat": 15.806608,
+      "lng": 74.486358
     },
     {
       "_type": "routeStop",
       "_key": "pt9",
       "name": "_9",
-      "lat": 15.798583,
-      "lng": 74.482114
+      "lat": 15.783526,
+      "lng": 74.484008
     },
     {
       "_type": "routeStop",
       "_key": "pt10",
       "name": "_10",
-      "lat": 15.770888,
-      "lng": 74.488139
+      "lat": 15.752148,
+      "lng": 74.491919
     },
     {
       "_type": "routeStop",
       "_key": "pt11",
       "name": "_11",
-      "lat": 15.741956,
-      "lng": 74.491533
+      "lat": 15.735422,
+      "lng": 74.495814
     },
     {
       "_type": "routeStop",
       "_key": "pt12",
       "name": "_12",
-      "lat": 15.720875,
-      "lng": 74.498274
+      "lat": 15.70929,
+      "lng": 74.500485
     },
     {
       "_type": "routeStop",
       "_key": "pt13",
       "name": "_13",
-      "lat": 15.686918,
-      "lng": 74.50314
+      "lat": 15.663102,
+      "lng": 74.499074
     },
     {
       "_type": "routeStop",
       "_key": "pt14",
       "name": "_14",
-      "lat": 15.637998,
-      "lng": 74.520135
+      "lat": 15.617945,
+      "lng": 74.518998
     },
     {
       "_type": "routeStop",
       "_key": "pt15",
       "name": "_15",
-      "lat": 15.600638,
-      "lng": 74.514348
+      "lat": 15.581668,
+      "lng": 74.516763
     },
     {
       "_type": "routeStop",
       "_key": "pt16",
       "name": "_16",
-      "lat": 15.570851,
-      "lng": 74.513169
+      "lat": 15.555874,
+      "lng": 74.49675
     },
     {
       "_type": "routeStop",
       "_key": "pt17",
       "name": "_17",
-      "lat": 15.546084,
-      "lng": 74.490478
+      "lat": 15.536889,
+      "lng": 74.491037
     },
     {
       "_type": "routeStop",
       "_key": "pt18",
       "name": "_18",
-      "lat": 15.528357,
-      "lng": 74.492257
+      "lat": 15.511766,
+      "lng": 74.484972
     },
     {
       "_type": "routeStop",
       "_key": "pt19",
       "name": "_19",
-      "lat": 15.49922,
-      "lng": 74.478405
+      "lat": 15.489696,
+      "lng": 74.476564
     },
     {
       "_type": "routeStop",
       "_key": "pt20",
       "name": "_20",
-      "lat": 15.469195,
-      "lng": 74.481663
+      "lat": 15.455943,
+      "lng": 74.481855
     },
     {
       "_type": "routeStop",
       "_key": "pt21",
       "name": "_21",
-      "lat": 15.446779,
-      "lng": 74.48531
+      "lat": 15.436517,
+      "lng": 74.487124
     },
     {
       "_type": "routeStop",
       "_key": "pt22",
       "name": "_22",
-      "lat": 15.428825,
-      "lng": 74.490896
+      "lat": 15.421014,
+      "lng": 74.492166
     },
     {
       "_type": "routeStop",
       "_key": "pt23",
       "name": "_23",
-      "lat": 15.410885,
-      "lng": 74.494576
+      "lat": 15.404239,
+      "lng": 74.493664
     },
     {
       "_type": "routeStop",
       "_key": "pt24",
       "name": "_24",
-      "lat": 15.395012,
-      "lng": 74.491566
+      "lat": 15.377265,
+      "lng": 74.493014
     },
     {
       "_type": "routeStop",
       "_key": "pt25",
       "name": "_25",
-      "lat": 15.36697,
-      "lng": 74.494358
+      "lat": 15.360514,
+      "lng": 74.501188
     },
     {
       "_type": "routeStop",
       "_key": "pt26",
       "name": "_26",
-      "lat": 15.346357,
-      "lng": 74.502702
+      "lat": 15.337433,
+      "lng": 74.510386
     },
     {
       "_type": "routeStop",
       "_key": "pt27",
       "name": "_27",
-      "lat": 15.34236,
-      "lng": 74.518649
+      "lat": 15.339313,
+      "lng": 74.530896
     },
     {
       "_type": "routeStop",
       "_key": "pt28",
       "name": "_28",
-      "lat": 15.33656,
-      "lng": 74.537242
+      "lat": 15.332204,
+      "lng": 74.544269
     },
     {
       "_type": "routeStop",
       "_key": "pt29",
       "name": "_29",
-      "lat": 15.329297,
-      "lng": 74.549274
+      "lat": 15.328417,
+      "lng": 74.552155
     },
     {
       "_type": "routeStop",
       "_key": "pt30",
       "name": "_30",
-      "lat": 15.326757,
-      "lng": 74.556178
+      "lat": 15.325153,
+      "lng": 74.559145
     },
     {
       "_type": "routeStop",
       "_key": "pt31",
       "name": "_31",
-      "lat": 15.322214,
-      "lng": 74.561741
+      "lat": 15.318551,
+      "lng": 74.565046
     },
     {
       "_type": "routeStop",
       "_key": "pt32",
       "name": "_32",
-      "lat": 15.316528,
-      "lng": 74.567049
+      "lat": 15.313292,
+      "lng": 74.570413
     },
     {
       "_type": "routeStop",
       "_key": "pt33",
       "name": "_33",
-      "lat": 15.308718,
-      "lng": 74.578389
+      "lat": 15.306364,
+      "lng": 74.592928
     },
     {
       "_type": "routeStop",
       "_key": "pt34",
       "name": "_34",
-      "lat": 15.299033,
-      "lng": 74.602224
+      "lat": 15.286711,
+      "lng": 74.611468
     },
     {
       "_type": "routeStop",
       "_key": "pt35",
       "name": "Dandeli bus stand",
-      "lat": 15.267,
-      "lng": 74.618001,
+      "lat": 15.248114,
+      "lng": 74.622239,
       "note": "Schematic endpoint — not turn-by-turn navigation."
     }
   ],
@@ -1286,246 +1286,756 @@
       "_type": "routeStop",
       "_key": "pt1",
       "name": "_1",
-      "lat": 15.399094,
-      "lng": 73.818459
+      "lat": 15.399196,
+      "lng": 73.819134
     },
     {
       "_type": "routeStop",
       "_key": "pt2",
       "name": "_2",
-      "lat": 15.398867,
-      "lng": 73.842414
+      "lat": 15.398112,
+      "lng": 73.844527
     },
     {
       "_type": "routeStop",
       "_key": "pt3",
       "name": "_3",
-      "lat": 15.395822,
-      "lng": 73.872374
+      "lat": 15.395764,
+      "lng": 73.87323
     },
     {
       "_type": "routeStop",
       "_key": "pt4",
       "name": "_4",
-      "lat": 15.40182,
-      "lng": 73.908343
+      "lat": 15.400993,
+      "lng": 73.90872
     },
     {
       "_type": "routeStop",
       "_key": "pt5",
       "name": "_5",
-      "lat": 15.370269,
-      "lng": 73.93449
+      "lat": 15.369891,
+      "lng": 73.936101
     },
     {
       "_type": "routeStop",
       "_key": "pt6",
       "name": "_6",
-      "lat": 15.347158,
-      "lng": 73.970102
+      "lat": 15.346445,
+      "lng": 73.97263
     },
     {
       "_type": "routeStop",
       "_key": "pt7",
       "name": "_7",
-      "lat": 15.352376,
-      "lng": 74.003488
+      "lat": 15.350876,
+      "lng": 74.003895
     },
     {
       "_type": "routeStop",
       "_key": "pt8",
       "name": "_8",
-      "lat": 15.323178,
-      "lng": 74.02634
+      "lat": 15.321413,
+      "lng": 74.028029
     },
     {
       "_type": "routeStop",
       "_key": "pt9",
       "name": "_9",
-      "lat": 15.327248,
-      "lng": 74.048084
+      "lat": 15.326514,
+      "lng": 74.04867
     },
     {
       "_type": "routeStop",
       "_key": "pt10",
       "name": "_10",
-      "lat": 15.339412,
-      "lng": 74.067778
+      "lat": 15.341058,
+      "lng": 74.070279
     },
     {
       "_type": "routeStop",
       "_key": "pt11",
       "name": "_11",
-      "lat": 15.366533,
-      "lng": 74.089129
+      "lat": 15.368076,
+      "lng": 74.089673
     },
     {
       "_type": "routeStop",
       "_key": "pt12",
       "name": "_12",
-      "lat": 15.382916,
-      "lng": 74.126124
+      "lat": 15.386456,
+      "lng": 74.124618
     },
     {
       "_type": "routeStop",
       "_key": "pt13",
       "name": "_13",
-      "lat": 15.360073,
-      "lng": 74.188497
+      "lat": 15.361522,
+      "lng": 74.198772
     },
     {
       "_type": "routeStop",
       "_key": "pt14",
       "name": "_14",
-      "lat": 15.390415,
-      "lng": 74.236611
+      "lat": 15.397187,
+      "lng": 74.23745
     },
     {
       "_type": "routeStop",
       "_key": "pt15",
       "name": "_15",
-      "lat": 15.410211,
-      "lng": 74.24022
+      "lat": 15.40832,
+      "lng": 74.242779
     },
     {
       "_type": "routeStop",
       "_key": "pt16",
       "name": "_16",
-      "lat": 15.414089,
-      "lng": 74.252822
+      "lat": 15.412808,
+      "lng": 74.254831
     },
     {
       "_type": "routeStop",
       "_key": "pt17",
       "name": "_17",
-      "lat": 15.415256,
-      "lng": 74.263901
+      "lat": 15.413504,
+      "lng": 74.263847
     },
     {
       "_type": "routeStop",
       "_key": "pt18",
       "name": "_18",
-      "lat": 15.411868,
-      "lng": 74.269206
+      "lat": 15.412348,
+      "lng": 74.266541
     },
     {
       "_type": "routeStop",
       "_key": "pt19",
       "name": "_19",
-      "lat": 15.417674,
-      "lng": 74.270931
+      "lat": 15.417206,
+      "lng": 74.273243
     },
     {
       "_type": "routeStop",
       "_key": "pt20",
       "name": "_20",
-      "lat": 15.414674,
-      "lng": 74.279934
+      "lat": 15.416966,
+      "lng": 74.279602
     },
     {
       "_type": "routeStop",
       "_key": "pt21",
       "name": "_21",
-      "lat": 15.426623,
-      "lng": 74.279467
+      "lat": 15.429041,
+      "lng": 74.279177
     },
     {
       "_type": "routeStop",
       "_key": "pt22",
       "name": "_22",
-      "lat": 15.43201,
-      "lng": 74.291564
+      "lat": 15.434831,
+      "lng": 74.291852
     },
     {
       "_type": "routeStop",
       "_key": "pt23",
       "name": "_23",
-      "lat": 15.439388,
-      "lng": 74.303353
+      "lat": 15.437362,
+      "lng": 74.314396
     },
     {
       "_type": "routeStop",
       "_key": "pt24",
       "name": "_24",
-      "lat": 15.437582,
-      "lng": 74.336586
+      "lat": 15.437211,
+      "lng": 74.34233
     },
     {
       "_type": "routeStop",
       "_key": "pt25",
       "name": "_25",
-      "lat": 15.434033,
-      "lng": 74.376741
+      "lat": 15.435279,
+      "lng": 74.381504
     },
     {
       "_type": "routeStop",
       "_key": "pt26",
       "name": "_26",
-      "lat": 15.447901,
-      "lng": 74.40865
+      "lat": 15.447686,
+      "lng": 74.425187
     },
     {
       "_type": "routeStop",
       "_key": "pt27",
       "name": "_27",
-      "lat": 15.434478,
-      "lng": 74.458628
+      "lat": 15.433394,
+      "lng": 74.467495
     },
     {
       "_type": "routeStop",
       "_key": "pt28",
       "name": "_28",
-      "lat": 15.422203,
-      "lng": 74.491929
+      "lat": 15.414065,
+      "lng": 74.494143
     },
     {
       "_type": "routeStop",
       "_key": "pt29",
       "name": "_29",
-      "lat": 15.387641,
-      "lng": 74.490602
+      "lat": 15.373577,
+      "lng": 74.490088
     },
     {
       "_type": "routeStop",
       "_key": "pt30",
       "name": "_30",
-      "lat": 15.345328,
-      "lng": 74.502755
+      "lat": 15.33731,
+      "lng": 74.508064
     },
     {
       "_type": "routeStop",
       "_key": "pt31",
       "name": "_31",
-      "lat": 15.336395,
-      "lng": 74.534983
+      "lat": 15.335329,
+      "lng": 74.540595
     },
     {
       "_type": "routeStop",
       "_key": "pt32",
       "name": "_32",
-      "lat": 15.328598,
-      "lng": 74.552482
+      "lat": 15.326389,
+      "lng": 74.556377
     },
     {
       "_type": "routeStop",
       "_key": "pt33",
       "name": "_33",
-      "lat": 15.318805,
-      "lng": 74.564721
+      "lat": 15.317441,
+      "lng": 74.566304
     },
     {
       "_type": "routeStop",
       "_key": "pt34",
       "name": "_34",
-      "lat": 15.310886,
-      "lng": 74.583851
+      "lat": 15.303756,
+      "lng": 74.595792
     },
     {
       "_type": "routeStop",
       "_key": "pt35",
       "name": "Dandeli bus stand",
-      "lat": 15.267,
-      "lng": 74.618001,
+      "lat": 15.248114,
+      "lng": 74.622239,
+      "note": "Schematic endpoint — not turn-by-turn navigation."
+    }
+  ],
+  "mopa-goa": [
+    {
+      "_type": "routeStop",
+      "_key": "pt0",
+      "name": "Mopa airport, Goa (GOX)",
+      "lat": 15.731041,
+      "lng": 73.867386
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt1",
+      "name": "_1",
+      "lat": 15.723356,
+      "lng": 73.865776
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt2",
+      "name": "_2",
+      "lat": 15.676089,
+      "lng": 73.837098
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt3",
+      "name": "_3",
+      "lat": 15.639139,
+      "lng": 73.846493
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt4",
+      "name": "_4",
+      "lat": 15.622701,
+      "lng": 73.884286
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt5",
+      "name": "_5",
+      "lat": 15.60534,
+      "lng": 73.936456
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt6",
+      "name": "_6",
+      "lat": 15.576708,
+      "lng": 73.985267
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt7",
+      "name": "_7",
+      "lat": 15.568023,
+      "lng": 74.008613
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt8",
+      "name": "_8",
+      "lat": 15.591967,
+      "lng": 74.034162
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt9",
+      "name": "_9",
+      "lat": 15.614715,
+      "lng": 74.077167
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt10",
+      "name": "_10",
+      "lat": 15.614292,
+      "lng": 74.10918
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt11",
+      "name": "_11",
+      "lat": 15.639052,
+      "lng": 74.114701
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt12",
+      "name": "_12",
+      "lat": 15.646134,
+      "lng": 74.111648
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt13",
+      "name": "_13",
+      "lat": 15.651055,
+      "lng": 74.123087
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt14",
+      "name": "_14",
+      "lat": 15.663687,
+      "lng": 74.151849
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt15",
+      "name": "_15",
+      "lat": 15.674356,
+      "lng": 74.167494
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt16",
+      "name": "_16",
+      "lat": 15.690671,
+      "lng": 74.196237
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt17",
+      "name": "_17",
+      "lat": 15.697457,
+      "lng": 74.235177
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt18",
+      "name": "_18",
+      "lat": 15.685248,
+      "lng": 74.274498
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt19",
+      "name": "_19",
+      "lat": 15.686295,
+      "lng": 74.317086
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt20",
+      "name": "_20",
+      "lat": 15.690776,
+      "lng": 74.363194
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt21",
+      "name": "_21",
+      "lat": 15.69687,
+      "lng": 74.409395
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt22",
+      "name": "_22",
+      "lat": 15.678373,
+      "lng": 74.437374
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt23",
+      "name": "_23",
+      "lat": 15.63442,
+      "lng": 74.508561
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt24",
+      "name": "_24",
+      "lat": 15.578441,
+      "lng": 74.516221
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt25",
+      "name": "_25",
+      "lat": 15.537514,
+      "lng": 74.491235
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt26",
+      "name": "_26",
+      "lat": 15.49455,
+      "lng": 74.475871
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt27",
+      "name": "_27",
+      "lat": 15.445225,
+      "lng": 74.486037
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt28",
+      "name": "_28",
+      "lat": 15.413157,
+      "lng": 74.494215
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt29",
+      "name": "_29",
+      "lat": 15.373081,
+      "lng": 74.489309
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt30",
+      "name": "_30",
+      "lat": 15.33739,
+      "lng": 74.510057
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt31",
+      "name": "_31",
+      "lat": 15.33505,
+      "lng": 74.541909
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt32",
+      "name": "_32",
+      "lat": 15.326317,
+      "lng": 74.556527
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt33",
+      "name": "_33",
+      "lat": 15.317286,
+      "lng": 74.566392
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt34",
+      "name": "_34",
+      "lat": 15.303229,
+      "lng": 74.595825
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt35",
+      "name": "Dandeli bus stand",
+      "lat": 15.248114,
+      "lng": 74.622239,
+      "note": "Schematic endpoint — not turn-by-turn navigation."
+    }
+  ],
+  "dharwad": [
+    {
+      "_type": "routeStop",
+      "_key": "pt0",
+      "name": "Dharwad",
+      "lat": 15.454319,
+      "lng": 75.006484
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt1",
+      "name": "_1",
+      "lat": 15.456994,
+      "lng": 75.004406
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt2",
+      "name": "_2",
+      "lat": 15.454931,
+      "lng": 74.997482
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt3",
+      "name": "_3",
+      "lat": 15.449921,
+      "lng": 74.990687
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt4",
+      "name": "_4",
+      "lat": 15.447698,
+      "lng": 74.983712
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt5",
+      "name": "_5",
+      "lat": 15.445194,
+      "lng": 74.977065
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt6",
+      "name": "_6",
+      "lat": 15.441525,
+      "lng": 74.97296
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt7",
+      "name": "_7",
+      "lat": 15.435206,
+      "lng": 74.966967
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt8",
+      "name": "_8",
+      "lat": 15.426789,
+      "lng": 74.964709
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt9",
+      "name": "_9",
+      "lat": 15.411393,
+      "lng": 74.958311
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt10",
+      "name": "_10",
+      "lat": 15.393759,
+      "lng": 74.941531
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt11",
+      "name": "_11",
+      "lat": 15.38566,
+      "lng": 74.933008
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt12",
+      "name": "_12",
+      "lat": 15.37515,
+      "lng": 74.916208
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt13",
+      "name": "_13",
+      "lat": 15.353966,
+      "lng": 74.90278
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt14",
+      "name": "_14",
+      "lat": 15.352252,
+      "lng": 74.882849
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt15",
+      "name": "_15",
+      "lat": 15.350195,
+      "lng": 74.857857
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt16",
+      "name": "_16",
+      "lat": 15.349045,
+      "lng": 74.838658
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt17",
+      "name": "_17",
+      "lat": 15.349086,
+      "lng": 74.824604
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt18",
+      "name": "_18",
+      "lat": 15.346383,
+      "lng": 74.804045
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt19",
+      "name": "_19",
+      "lat": 15.335875,
+      "lng": 74.778467
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt20",
+      "name": "_20",
+      "lat": 15.332003,
+      "lng": 74.766722
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt21",
+      "name": "_21",
+      "lat": 15.33301,
+      "lng": 74.755699
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt22",
+      "name": "_22",
+      "lat": 15.330534,
+      "lng": 74.746915
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt23",
+      "name": "_23",
+      "lat": 15.328691,
+      "lng": 74.730743
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt24",
+      "name": "_24",
+      "lat": 15.327357,
+      "lng": 74.719221
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt25",
+      "name": "_25",
+      "lat": 15.324178,
+      "lng": 74.71411
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt26",
+      "name": "_26",
+      "lat": 15.310415,
+      "lng": 74.695191
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt27",
+      "name": "_27",
+      "lat": 15.306469,
+      "lng": 74.688328
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt28",
+      "name": "_28",
+      "lat": 15.293767,
+      "lng": 74.684156
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt29",
+      "name": "_29",
+      "lat": 15.283368,
+      "lng": 74.677556
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt30",
+      "name": "_30",
+      "lat": 15.275798,
+      "lng": 74.666818
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt31",
+      "name": "_31",
+      "lat": 15.267679,
+      "lng": 74.65691
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt32",
+      "name": "_32",
+      "lat": 15.25457,
+      "lng": 74.646559
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt33",
+      "name": "_33",
+      "lat": 15.249199,
+      "lng": 74.63482
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt34",
+      "name": "_34",
+      "lat": 15.248725,
+      "lng": 74.627806
+    },
+    {
+      "_type": "routeStop",
+      "_key": "pt35",
+      "name": "Dandeli bus stand",
+      "lat": 15.248114,
+      "lng": 74.622239,
       "note": "Schematic endpoint — not turn-by-turn navigation."
     }
   ]

@@ -163,6 +163,14 @@ export const marketingPage = defineType({
         'Matches a stay document `kind` (stays child pages). Also decides which page the homepage card links to: set it only on the main page for a topic.',
     }),
     defineField({
+      name: 'gallery',
+      title: 'Photo gallery (carousel)',
+      type: 'array',
+      of: [{ type: 'imageWithMeta' }],
+      description:
+        'Shown as a scrolling carousel near the top of the page. Use real photographs of the place or activity; credit and licence are required for CC images. Never reuse the same asset on a different subject.',
+    }),
+    defineField({
       name: 'cardImage',
       type: 'imageWithMeta',
       description: 'Thumbnail for hub list cards. Falls back to heroImage.',

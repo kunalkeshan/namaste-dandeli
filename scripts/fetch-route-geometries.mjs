@@ -6,34 +6,9 @@
  */
 import { writeFileSync } from 'node:fs';
 
-const DEST = { name: 'Dandeli bus stand', lon: 74.618, lat: 15.267 };
+import { DEST, ORIGINS } from './route-points.mjs';
 
-const ROUTES = [
-  {
-    slug: 'hubballi-airport',
-    origin: { name: 'Hubballi airport (HBX)', lon: 75.0841, lat: 15.3617 },
-  },
-  {
-    slug: 'hubballi-city',
-    origin: { name: 'Hubballi city & station', lon: 75.1597, lat: 15.3478 },
-  },
-  {
-    slug: 'alnavar-junction',
-    origin: { name: 'Alnavar Junction', lon: 74.7397, lat: 15.4267 },
-  },
-  {
-    slug: 'londa-junction',
-    origin: { name: 'Londa Junction', lon: 74.5185, lat: 15.4053 },
-  },
-  {
-    slug: 'belagavi-airport',
-    origin: { name: 'Belagavi airport (IXG)', lon: 74.6183, lat: 15.8593 },
-  },
-  {
-    slug: 'dabolim-goa',
-    origin: { name: 'Dabolim airport, Goa (GOI)', lon: 73.8314, lat: 15.3809 },
-  },
-];
+const ROUTES = ORIGINS.map((o) => ({ slug: o.slug, origin: o }));
 
 const OSRM = 'https://router.project-osrm.org/route/v1/driving';
 

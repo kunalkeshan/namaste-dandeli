@@ -28,7 +28,7 @@ export const addFaqs = (base, extra) => {
   const have = new Set((base.faqs ?? []).map((f) => f.question));
   return [...(base.faqs ?? []), ...extra.filter((f) => !have.has(f.question))];
 };
-export const image = (assetId, alt, credit, licence, subject = 'region') => ({
+export const image = (assetId, alt, credit, licence, subject = 'region', hotspot) => ({
   _type: 'imageWithMeta',
   _key: assetId.slice(6, 22),
   asset: { _type: 'reference', _ref: assetId },
@@ -36,6 +36,7 @@ export const image = (assetId, alt, credit, licence, subject = 'region') => ({
   credit,
   licence,
   subject,
+  ...(hotspot ? { hotspot: { _type: 'sanity.imageHotspot', ...hotspot } } : {}),
 });
 export const SUPA_BACKWATERS =
   'image-925e9b463086533f3f0ed4ae2831ba6969fd6a1c-3840x2199-jpg';

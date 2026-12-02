@@ -276,6 +276,14 @@ wrong, and two were fabricated by research agents on this very project.
   a re-upload renames `originalFilename`, which broke `regionImages()` (the `commons-rafting.jpg`
   and `commons-sykesPoint.jpg` slots) and failed the build. `scripts/upload-guide-images.mjs`
   skips those two for that reason.
+- **Route endpoints live in ONE file**, `scripts/route-points.mjs`, shared by
+  `measure-routes.mjs` (numbers) and `fetch-route-geometries.mjs` (map line). The numbers
+  that appear in page text (the first FAQ) come from `MEASURED` in `seo-content-routes-2.mjs`.
+  A route page exists for every `route` document (`routeRefFrom` == `route.from`), so every
+  row on the homepage and `/routes` is a link.
+- **Per-page photo carousel**: `marketingPage.gallery`. Hub card, hero and gallery images are
+  chosen per page in `MEDIA` (`seo-content-guides.mjs`); never reuse one photo as the card of
+  two pages. A photo of a different place says so in its visible credit.
 - **Content is Sanity, never code.** Irshad edits from his phone. Homepage links
   resolve from each page's `activityName` / `routeRefFrom` / `stayKind` field, not a
   slug table; guide text is the Portable Text `body`; headings, quick facts, related

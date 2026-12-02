@@ -19,7 +19,7 @@
  * with licence and credit read from Wikimedia Commons.
  */
 import { readFileSync } from 'node:fs';
-import { h1, p, ul, body } from './seo-pt.mjs';
+import { h1, h2, p, ul, body, callout } from './seo-pt.mjs';
 import { faq, fact, rel, addFaqs, image } from './seo-helpers.mjs';
 
 const A = JSON.parse(
@@ -29,7 +29,7 @@ const A = JSON.parse(
 export const g = (key) => {
   const a = A[key];
   if (!a) throw new Error(`unknown guide image ${key}`);
-  return image(a.id, a.alt, a.credit, a.licence, 'region');
+  return image(a.id, a.alt, a.credit, a.licence, 'region', a.hotspot);
 };
 
 /** Homepage + hub order (top to bottom). Drag-and-drop in Studio replaces it later. */
@@ -62,6 +62,84 @@ export const ACTIVITY_ORDER = [
   'activity-2', // Coracle ride
   'activity-3', // Birdwatching
 ];
+
+/**
+ * Per-page media: hero, card (the /things-to-do hub tile) and carousel gallery.
+ * Cards are all different on purpose. Keys are in scripts/guide-assets.json.
+ */
+export const MEDIA = {
+  'kali-tiger-reserve': {
+    card: 'kali-tiger-wild',
+    gallery: [
+      'kali-tiger-wild',
+      'black-panther-kabini',
+      'kali-gaur-grazing',
+      'ganeshgudi-giant-squirrel',
+      'kali1',
+      'kali-watering-hole-tree',
+      'kali-morning-rays',
+    ],
+  },
+  'jungle-safari': {
+    gallery: [
+      'kali-evergreen-road',
+      'kali-kadra-deciduous',
+      'kali-forest-stream',
+      'kali-watering-hole-tree',
+    ],
+  },
+  'anshi-sightseeing': {
+    hero: 'anshi-park-view-2',
+    card: 'anshi-park-view-1',
+    gallery: ['anshi-park-view-1', 'anshi-park-view-2', 'kali-castlerock-evergreen'],
+  },
+  ulavi: {
+    hero: 'kali-kadra-deciduous',
+    card: 'kali-forest-stream',
+    gallery: ['kali-forest-stream', 'kali-kadra-deciduous', 'kali-morning-rays'],
+  },
+  'kavala-caves': {
+    hero: 'kav1',
+    card: 'kali-castlerock-evergreen',
+    gallery: ['kav1', 'kali-castlerock-evergreen', 'kali-watering-hole-tree'],
+  },
+  'magod-falls': { gallery: ['magod1', 'magod2', 'magod-falls-in-flow'] },
+  'sathodi-falls': { gallery: ['sath1', 'sath2', 'sath3', 'sathodi-falls-sirsi-road'] },
+  hornbills: {
+    gallery: ['horn3', 'horn4', 'horn5', 'horn6', 'hornbill-malabar-pied-pair'],
+  },
+  birdwatching: {
+    gallery: [
+      'gan1',
+      'gan2',
+      'bird-racket-tailed-drongo',
+      'bird-velvet-fronted-nuthatch',
+      'bird-brown-boobook',
+    ],
+  },
+  kayaking: {
+    hero: 'river-kali-dandeli-1',
+    card: 'river-kali-trees',
+    gallery: ['river-kali-dandeli-1', 'river-kali-trees', 'river-kali-silent'],
+  },
+  zorbing: {
+    hero: 'river-kali-bridge-flow',
+    card: 'river-kali-view',
+    gallery: ['river-kali-bridge-flow', 'river-kali-view'],
+  },
+  zipline: {
+    hero: 'kali-morning-rays',
+    card: 'kali-evergreen-road',
+    gallery: ['kali-morning-rays', 'kali-evergreen-road'],
+  },
+  'river-crossing': {
+    hero: 'kr2',
+    card: 'river-kali-silent',
+    gallery: ['kr2', 'river-kali-silent', 'river-kali-dandeli-1'],
+  },
+  'supa-dam': { gallery: ['supa1', 'supa2', 'kr1'] },
+  'white-water-rafting': { gallery: ['raft1', 'raft2', 'river-kali-evening'] },
+};
 
 const wa = (what) =>
   `Hi Irshad, we would like to ${what}.\n\nDates: \nGroup size: \nPickup from: `;
@@ -122,9 +200,24 @@ export const pages = [
       p(
         'Karnataka Tourism lists tiger, leopard, elephant, bison, wild dog, sambar, spotted deer, sloth bear and wild boar among the residents, with hanuman langur and bonnet macaque in the trees. It also records all four of the resident hornbill species, which is why [birdwatchers](/things-to-do/birdwatching) and [hornbill](/things-to-do/hornbills) fans come.',
       ),
+      ig('kali-tiger-wild'),
       p(
-        'Kali is one of India’s best-known black panther territories. Tigers, elephants and the black panther are here but rarely seen, and no one can honestly promise you a sighting. What you can count on is the forest.',
+        'The tiger above was photographed in the wild in Uttara Kannada. Tigers are here but rarely seen, and no one can honestly promise you one. What you can count on is the forest.',
       ),
+      h2('The black panther'),
+      p(
+        'Kali is one of India’s best-known black panther territories. A black panther is not a separate species: it is a leopard with a dark colour variant, called melanistic. Sightings are rare and no one can honestly promise one.',
+      ),
+      ig('black-panther-kabini'),
+      callout(
+        'A note on the photograph: it shows a black panther at Kabini, another Karnataka reserve, because we do not have a free-licensed photograph from Kali itself. It is here to show what the animal looks like, not to suggest you will see one on a safari.',
+      ),
+      h2('Gaur, squirrels and the rest'),
+      p(
+        'Bison, called gaur in India, graze in open forest clearings, and the Malabar giant squirrel, with its long dark tail, moves through the canopy around Ganeshgudi. Both are far more likely to be seen than a big cat.',
+      ),
+      ig('kali-gaur-grazing'),
+      ig('ganeshgudi-giant-squirrel'),
       ig('kali5'),
       h1('How people see it'),
       p(
@@ -621,7 +714,7 @@ export const pages = [
       p(
         'Zorbing means rolling around inside a large transparent inflatable ball. On the Kali it is done as water zorbing, on a calm stretch of shallows. Karnataka Tourism lists zorbing among the water activities near Ganeshgudi, run under supervision with safety gear.',
       ),
-      ig('kr1'),
+      ig('zorbing-yercaud'),
       h1('Who it suits'),
       p(
         'It is the low-stakes option: no rapids, no fitness test, mostly about laughing. It suits families and groups who want something lighter than rafting. Tell the operator about anyone who is nervous or unwell.',

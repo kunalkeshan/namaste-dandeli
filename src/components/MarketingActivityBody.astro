@@ -6,10 +6,16 @@ import type { Img } from '../content';
 interface Props {
   activity: Activity & { photos: Img[] };
   fallbackImage?: Img | null;
+  /** The page's own gallery; shown first, then the activity's photos. */
+  gallery?: Img[];
 }
-const { activity, fallbackImage } = Astro.props;
-const photos =
+const { activity, fallbackImage, gallery = [] } = Astro.props;
+const own =
   activity.photos.length > 0 ? activity.photos : fallbackImage ? [fallbackImage] : [];
+// Page gallery first, then the activity's own photos, each picture once.
+const photos = [...gallery, ...own].filter(
+  (p, i, all) => all.findIndex((q) => q.src === p.src) === i,
+);
 ---
 
 {photos.length > 0 && (

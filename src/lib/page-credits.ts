@@ -20,6 +20,7 @@ export function imgsOnMarketingPage(
     page.heroImage,
     page.cardImage,
     ...inline,
+    ...page.gallery,
     ...extras,
   ];
   return list.filter((i): i is Img => i != null);

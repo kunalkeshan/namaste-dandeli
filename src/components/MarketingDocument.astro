@@ -12,6 +12,7 @@ import RouteOsmMap from './RouteOsmMap.astro';
 import RoutesMapScript from './RoutesMapScript.astro';
 import MarketingHubCards from './MarketingHubCards.astro';
 import MarketingActivityBody from './MarketingActivityBody.astro';
+import Carousel from './Carousel.astro';
 import MarketingStayBody from './MarketingStayBody.astro';
 import PageAttributions from './PageAttributions.astro';
 import LegalBody from './LegalBody.astro';
@@ -231,7 +232,18 @@ const distanceLine =
           <MarketingActivityBody
             activity={activity}
             fallbackImage={activityFallbackImage}
+            gallery={page.gallery}
           />
+        )}
+        {!activity && page.gallery.length > 0 && (
+          <div class="reveal img-frame max-w-3xl rounded-lg">
+            <Carousel
+              photos={page.gallery}
+              label={page.pageTitle}
+              sizes="(min-width: 768px) 60vw, 90vw"
+              aspect="aspect-[5/3]"
+            />
+          </div>
         )}
         {stay && <MarketingStayBody stay={stay} />}
         {page.sections.map((sec) => (

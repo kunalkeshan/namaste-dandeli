@@ -97,6 +97,7 @@ export const CONTENT_QUERY = defineQuery(`{
     whatsappMessage, enquiryTopic,
     "heroImage": heroImage ${IMG},
     "cardImage": cardImage ${IMG},
+    "gallery": gallery[] ${IMG},
     routeStops[]{ name, note, lat, lng, promoteSlug },
     geo{ lat, lng },
     quickFactsHeading, relatedHeading, serviceType,
