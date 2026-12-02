@@ -105,3 +105,19 @@ Asking customers to **mention a staff member by name is now prohibited**, as is
 pressuring for a review while they are still in the car. Compliant: a Google review
 short link sent by WhatsApp after drop-off with open language ("share your
 experience"), plus a passive QR card in each vehicle.
+
+## Search Console queries → pages (2026-12)
+
+| Query family                                                                                      | Page                                                                                               |
+| ------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| supa dam, dandeli supa dam, dam in dandeli, supa dam capacity / district / backwater / view point | `/things-to-do/supa-dam` (FAQs + "plain answers")                                                  |
+| syntheri rock(s), syntheri rocks dandeli, synthetic rock dandeli                                  | `/things-to-do/syntheri-rocks`                                                                     |
+| sykes point, sykes view point, sykes point dandeli timings                                        | `/things-to-do/sykes-point`                                                                        |
+| kali tiger reserve (safari), kali forest reserve                                                  | `/things-to-do/kali-tiger-reserve`, `/jungle-safari`                                               |
+| coracle ride dandeli                                                                              | `/things-to-do/coracle-ride`                                                                       |
+| ganeshgudi, ganeshgudi rafting                                                                    | folded into `/white-water-rafting`, `/supa-dam`, `/birdwatching` (no standalone page, by decision) |
+| bird watching dandeli, what about hornbill                                                        | `/things-to-do/birdwatching`, `/things-to-do/hornbills`                                            |
+| londa / alnavar / goa / hubli airport to dandeli (distance)                                       | route pages; FAQ points at the measured figure                                                     |
+| nearest airport to dandeli (karnataka)                                                            | `/routes` hub FAQ                                                                                  |
+
+Route FAQs never hard-code a distance: the number renders from `Confirmed<Distance>`.

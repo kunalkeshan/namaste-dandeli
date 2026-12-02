@@ -15,6 +15,11 @@ import { IMAGE_FIELDS } from './sanity';
  */
 const IMG = `{ ${IMAGE_FIELDS} }`;
 
+/** How many activity cards the homepage shows. The limit lives IN the query. */
+export const HOMEPAGE_ACTIVITY_LIMIT = 6;
+const ACTIVITY_ORDER = `order(coalesce(orderRank, "~") asc, order asc)`;
+const ACTIVITY_FIELDS = `{ name, blurb, duration, season, caveat, "photos": photos[] ${IMG} }`;
+
 /** The flat object a Confirmed<T> is stored as. See narrowConfirmed. */
 const FACT = `{ confirmed, value, confirmedOn, source, fallback, blocker }`;
 const DISTANCE = `{ confirmed, km, drive, confirmedOn, source, fallback, blocker }`;
@@ -50,9 +55,12 @@ export const CONTENT_QUERY = defineQuery(`{
   "vehicles": *[_type == "vehicle"] | order(order asc){
     name, seats, suits, note, "photos": photos[] ${IMG}
   },
-  "activities": *[_type == "activity"] | order(order asc){
-    name, blurb, duration, season, caveat, "photos": photos[] ${IMG}
-  },
+  // Homepage: only the first N, sliced by the database, not in the component.
+  // Studio's drag-and-drop order decides which N.
+  "homeActivities": *[_type == "activity"] | ${ACTIVITY_ORDER}[0...${HOMEPAGE_ACTIVITY_LIMIT}]${ACTIVITY_FIELDS},
+  // Full set: needed only to join a things-to-do page to its activity card
+  // and to credit every rendered photograph. Never rendered as a list.
+  "activities": *[_type == "activity"] | ${ACTIVITY_ORDER}${ACTIVITY_FIELDS},
   "stays": *[_type == "stay"] | order(order asc){
     kind, blurb, "photos": photos[] ${IMG}
   },
@@ -75,14 +83,14 @@ export const CONTENT_QUERY = defineQuery(`{
   // page that exists but is not listed is intentionally not in the
   // footer, and a type-wide query would surface it anyway.
   "legalPages": *[_id == "siteSettings"][0].legalPages[]->${LEGAL},
-  "marketingPages": *[_type == "marketingPage"] | order(section asc, slug asc){
+  "marketingPages": *[_type == "marketingPage"] | order(section asc, coalesce(orderRank, "~") asc, slug asc){
     section, slug, published, blocker,
     title, description, pageTitle, eyebrow, lede,
     sections[]{ heading, body },
     quickFacts[]{ label, value },
     // Projected WHOLE, like a legal body: a sub-projection that forgot
     // markDefs would silently drop every link href.
-    body,
+    body[]{ ..., _type == "imageWithMeta" => { ${IMAGE_FIELDS} } },
     relatedPages[]{ section, slug, label },
     faqs[]{ question, answer },
     quotes[]{ author, text, pull, dateLabel },

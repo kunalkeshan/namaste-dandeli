@@ -25,6 +25,8 @@ export interface LegalBlock {
   level?: number;
   children?: { _type: string; _key?: string; text?: string; marks?: string[] }[];
   markDefs?: { _type: string; _key: string; href?: string }[];
+  /** Inline photograph (guide bodies only), resolved by the adapter. */
+  img?: import('./sanity').Img;
 }
 
 export interface LegalPage {

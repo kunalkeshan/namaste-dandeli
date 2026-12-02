@@ -199,6 +199,13 @@ async function loadContent() {
     }),
   ) as never;
 
+  const homeActivities: (Activity & { photos: Img[] })[] = (raw.homeActivities ?? []).map(
+    (a: never) => ({
+      ...(a as object),
+      photos: allImgs((a as { photos?: unknown[] }).photos),
+    }),
+  ) as never;
+
   const stays: (Stay & { photos: Img[] })[] = (raw.stays ?? []).map((st: never) => ({
     ...(st as object),
     photos: allImgs((st as { photos?: unknown[] }).photos),
@@ -283,7 +290,12 @@ async function loadContent() {
       quickFacts: ((row.quickFacts ?? []) as { label?: string; value?: string }[])
         .filter((f) => f?.label?.trim() && f?.value?.trim())
         .map((f) => ({ label: String(f.label), value: String(f.value) })),
-      body: (Array.isArray(row.body) ? row.body : []) as LegalBlock[],
+      body: ((Array.isArray(row.body) ? row.body : []) as LegalBlock[])
+        .map((b) =>
+          b._type === 'imageWithMeta' ? { ...b, img: toImg(b as never) ?? undefined } : b,
+        )
+        // An inline image with no asset has nothing to render.
+        .filter((b) => b._type !== 'imageWithMeta' || b.img),
       relatedPages: ((row.relatedPages ?? []) as MarketingPage['relatedPages']).filter(
         (r) => r?.section && r?.slug,
       ),
@@ -377,6 +389,7 @@ async function loadContent() {
     ...siteLinks(site),
     vehicles,
     activities,
+    homeActivities,
     stays,
     routes,
     reviews,

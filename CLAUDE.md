@@ -265,6 +265,17 @@ wrong, and two were fabricated by research agents on this very project.
   forget. `method` and `placement` must also be registered as event-scoped custom
   dimensions in the GA4 UI or their values never reach reports — and registration
   is not retroactive. See `docs/launch-runbook.md`.
+- **Homepage activities are limited IN the GROQ query** (`homeActivities`,
+  `HOMEPAGE_ACTIVITY_LIMIT` in `query.ts`), not sliced in the component. Order is Studio
+  drag-and-drop (`@sanity/orderable-document-list`, `orderRank`); `/things-to-do` hub cards
+  sort by the same rank. `activities` (full set) exists only to join pages to cards.
+- **Inline guide images**: a marketing `body` is `guideContent` (blockContent + `imageWithMeta`).
+  The adapter resolves them with `toImg`; `GuideImage.astro` renders the picture with its
+  credit visible, and the credit joins the page's credits list. Legal bodies stay image-free.
+- **Never re-upload an image that already exists in Sanity.** Assets dedupe on content hash and
+  a re-upload renames `originalFilename`, which broke `regionImages()` (the `commons-rafting.jpg`
+  and `commons-sykesPoint.jpg` slots) and failed the build. `scripts/upload-guide-images.mjs`
+  skips those two for that reason.
 - **Content is Sanity, never code.** Irshad edits from his phone. Homepage links
   resolve from each page's `activityName` / `routeRefFrom` / `stayKind` field, not a
   slug table; guide text is the Portable Text `body`; headings, quick facts, related

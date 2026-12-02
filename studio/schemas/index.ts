@@ -1,6 +1,6 @@
 import { confirmedFact, confirmedDistance } from './objects/confirmedFact';
 import { imageWithMeta } from './objects/imageWithMeta';
-import { blockContent } from './objects/blockContent';
+import { blockContent, guideContent } from './objects/blockContent';
 import { faqItem } from './objects/faqItem';
 import { pageSection } from './objects/pageSection';
 import { pageQuote } from './objects/pageQuote';
@@ -18,6 +18,7 @@ export const schemaTypes = [
   confirmedDistance,
   imageWithMeta,
   blockContent,
+  guideContent,
   faqItem,
   pageSection,
   pageQuote,

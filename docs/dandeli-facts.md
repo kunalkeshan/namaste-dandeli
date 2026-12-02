@@ -39,6 +39,25 @@ sources with instructions to default to REFUTED when unconfirmed.
 | Kalinadi project 1,180 MW total incl. 810 MW Nagjhari powerhouse                        | Wikipedia and others           |
 | Dam interior restricted (KPCL); public view from the bridge over the Kali               | trawell, dandelidays, others   |
 
+### Guide pass (2026-12-03) — sources checked for the new things-to-do pages
+
+| Fact                                                                                                                                                                                    | Source                                         |
+| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------- |
+| Magod Falls: Bedti river, Yellapur taluk, ~650 ft in two leaps, ~17 km from Yellapur; best July–December; railed walkway to viewpoint                                                   | Karnataka Tourism, Wikipedia                   |
+| Sathodi Falls: ~15 m; drains to the Kodasalli reservoir on the Kali; access on foot over rocky paths; dip is possible, take care with children                                          | Karnataka Tourism, Wikipedia                   |
+| Kali Tiger Reserve = Dandeli Wildlife Sanctuary (475.018 km²) + Anshi National Park (339.866 km²); all four hornbills resident; six ranges; safari 6–8 AM / 4–6 PM, report 15 min early | Karnataka Tourism, Wikipedia                   |
+| Ulavi: Joida (Supa) taluk; samadhi of Channabasavanna (Lingayat); Akka Nagalambike cave; Kittur family trust >200 years                                                                 | Wikipedia, Deccan Herald                       |
+| Kayaking, zorbing, river crossing, coracle on designated Kali stretches near Ganeshgudi; licensed operators; November–June                                                              | Karnataka Tourism ("Water thrills at Dandeli") |
+| Zipline, rope cycling, Burma bridge at adventure camps in Ganeshgudi and Old Dandeli                                                                                                    | Karnataka Tourism                              |
+| Joida taluk is the same area as Supa taluk (Supa village was submerged by the dam)                                                                                                      | Wikipedia, villageinfo, OSM                    |
+| Supa reservoir gross storage ≈ 4,178 million m³; full reservoir level 564 m                                                                                                             | Wikipedia, power-technology, CWC/CEA reports   |
+| Nearest airport by **measured road distance**: Hubballi 78 km, Belagavi 97 km, Dabolim 140 km (route docs, 2026-11-26)                                                                  | OSRM, two endpoints                            |
+
+Left OUT on purpose (single source, or sources disagree): any price, entry fee, timing or
+opening hours; Supa Dam capacity in TMC ft (145 vs 147); the Sathodi distance from Yellapur
+(27 vs 32 km); Kavala step counts; a Kali Tiger Reserve area summing the two core parks.
+Note: the "Goa 130 km / 3h23m" rejection below stands; the measured value is 140 km / 2 hr 22.
+
 ---
 
 ## ❌ REJECTED — do not publish
