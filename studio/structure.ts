@@ -1,4 +1,5 @@
 import type { StructureResolver } from 'sanity/structure';
+import { orderableDocumentListDeskItem } from '@sanity/orderable-document-list';
 import { SINGLETONS } from './schemas';
 
 /**
@@ -13,7 +14,7 @@ import { SINGLETONS } from './schemas';
  * create/duplicate actions and the initial-value template, or the
  * global "+" still makes orphans.
  */
-export const structure: StructureResolver = (S) =>
+export const structure: StructureResolver = (S, context) =>
   S.list()
     .title('Namaste Dandeli')
     .items([
@@ -28,13 +29,26 @@ export const structure: StructureResolver = (S) =>
         ),
       S.divider(),
       S.documentTypeListItem('vehicle').title('Vehicles'),
-      S.documentTypeListItem('activity').title('Activities'),
+      orderableDocumentListDeskItem({
+        type: 'activity',
+        title: 'Activities (homepage: first 6)',
+        S,
+        context,
+      }),
       S.documentTypeListItem('stay').title('Stays'),
       S.documentTypeListItem('route').title('Routes'),
       S.documentTypeListItem('review').title('Reviews'),
       S.documentTypeListItem('assurance').title('Solo-travel assurances'),
       S.divider(),
-      S.documentTypeListItem('marketingPage').title('SEO pages'),
+      orderableDocumentListDeskItem({
+        type: 'marketingPage',
+        id: 'orderable-things-to-do',
+        title: 'Things to do pages (drag to order)',
+        filter: '_type == "marketingPage" && section == "things-to-do" && slug != "hub"',
+        S,
+        context,
+      }),
+      S.documentTypeListItem('marketingPage').title('All SEO pages'),
       S.divider(),
       S.documentTypeListItem('legalPage').title('Legal pages'),
       S.divider(),

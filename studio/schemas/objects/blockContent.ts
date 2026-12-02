@@ -68,3 +68,17 @@ export const blockContent = defineType({
     }),
   ],
 });
+
+/**
+ * The long-form guide body on marketing pages: everything in
+ * blockContent PLUS inline photographs. Legal pages keep plain
+ * blockContent (no image member — see above). Inline images carry the
+ * same alt / credit / licence as every other image; the credit is
+ * rendered under the picture and listed in the page's credits.
+ */
+export const guideContent = defineType({
+  name: 'guideContent',
+  title: 'Guide content',
+  type: 'array',
+  of: [...blockContent.of!, defineArrayMember({ type: 'imageWithMeta' })],
+});

@@ -59,6 +59,7 @@ export const sections = {
     lede:
       'Most of it sits twenty to forty minutes out of town, down roads that ' +
       'are easier with someone who drives them every week.',
+    seeAll: 'View all activities',
   },
   routes: {
     eyebrow: 'Getting there and back',

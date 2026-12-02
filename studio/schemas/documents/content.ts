@@ -1,4 +1,5 @@
 import { defineField, defineType } from 'sanity';
+import { orderRankField } from '@sanity/orderable-document-list';
 
 /** Shared: explicit sort key. GROQ guarantees no order without one. */
 const order = defineField({
@@ -52,6 +53,8 @@ export const activity = defineType({
     }),
     defineField({ name: 'photos', type: 'array', of: [{ type: 'imageWithMeta' }] }),
     order,
+    // Drag-and-drop rank from the Activities list; the homepage shows the first six.
+    orderRankField({ type: 'activity' }),
   ],
   preview: { select: { title: 'name', subtitle: 'duration', media: 'photos.0' } },
 });

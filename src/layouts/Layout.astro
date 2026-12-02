@@ -208,6 +208,7 @@ const jsonLd = {
 
 const ogImageUrl = ogImage?.src ?? new URL('/og.jpg', canonical.origin).href;
 const ogImageAlt = ogImage?.alt || `${site.name}: cabs, trips and stays across Dandeli`;
+const ICON_V = '2';
 ---
 
 <!doctype html>
@@ -276,12 +277,25 @@ const ogImageAlt = ogImage?.alt || `${site.name}: cabs, trips and stays across D
       />
     )}
 
-    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png" />
-    <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
-    <link rel="icon" type="image/png" sizes="512x512" href="/icon.png" />
+    {/* ?v= is a cache-buster for GOOGLE's favicon store, which keys on the icon URL and
+        had already cached a failed fetch (see the favicon.svg XML note in verify-content).
+        Bump it only when the artwork changes. */}
+    <link rel="icon" href={`/favicon.ico?v=${ICON_V}`} sizes="16x16 32x32 48x48" />
+    <link rel="icon" href={`/favicon.svg?v=${ICON_V}`} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={`/apple-touch-icon.png?v=${ICON_V}`} />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="48x48"
+      href={`/favicon-48x48.png?v=${ICON_V}`}
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href={`/icon-192.png?v=${ICON_V}`}
+    />
+    <link rel="icon" type="image/png" sizes="512x512" href={`/icon.png?v=${ICON_V}`} />
     <link rel="manifest" href="/site.webmanifest" />
     <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
     {faqLd && <script type="application/ld+json" set:html={JSON.stringify(faqLd)} />}

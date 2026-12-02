@@ -2,18 +2,7 @@
  * Double-measure driving routes (two OSRM endpoints) for launch blockers.
  * Endpoints: Dandeli bus stand. Run: node scripts/measure-routes.mjs
  */
-const DEST = { name: 'Dandeli bus stand', lon: 74.618, lat: 15.267 };
-
-const ORIGINS = [
-  { id: 0, name: 'Hubballi Airport (HBX)', lon: 75.0841, lat: 15.3617 },
-  { id: 1, name: 'Hubballi city & station', lon: 75.1597, lat: 15.3478 },
-  { id: 2, name: 'Alnavar Junction', lon: 74.7397, lat: 15.4267 },
-  { id: 3, name: 'Londa Junction', lon: 74.5185, lat: 15.4053 },
-  { id: 4, name: 'Belagavi Airport (IXG)', lon: 74.6183, lat: 15.8593 },
-  { id: 5, name: 'Dabolim Airport, Goa (GOI)', lon: 73.8314, lat: 15.3809 },
-  { id: 6, name: 'Mopa Airport, Goa (GOX)', lon: 73.8706, lat: 15.744 },
-  { id: 7, name: 'Dharwad', lon: 75.0119, lat: 15.0186 },
-];
+import { DEST, ORIGINS } from './route-points.mjs';
 
 const SERVERS = [
   { name: 'project-osrm', path: 'https://router.project-osrm.org/route/v1/driving' },

@@ -15,7 +15,14 @@ export function imgsOnMarketingPage(
   page: MarketingPage,
   extras: (Img | null | undefined)[] = [],
 ): Img[] {
-  const list: (Img | null | undefined)[] = [page.heroImage, page.cardImage, ...extras];
+  const inline = page.body.map((b) => b.img);
+  const list: (Img | null | undefined)[] = [
+    page.heroImage,
+    page.cardImage,
+    ...inline,
+    ...page.gallery,
+    ...extras,
+  ];
   return list.filter((i): i is Img => i != null);
 }
 

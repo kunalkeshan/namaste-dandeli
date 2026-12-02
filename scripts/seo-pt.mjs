@@ -50,6 +50,8 @@ const block = (text, style = 'normal', extra = {}) => ({
 
 export const h1 = (t) => block(t, 'h1');
 export const h2 = (t) => block(t, 'h2');
+/** A callout: renders as the site's blockquote style. */
+export const callout = (t) => block(t, 'blockquote');
 export const p = (t) => block(t);
 export const ul = (items) =>
   items.map((t) => block(t, 'normal', { listItem: 'bullet', level: 1 }));

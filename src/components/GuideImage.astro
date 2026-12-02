@@ -1,0 +1,36 @@
+---
+/**
+ * An inline photograph inside a Portable Text guide body.
+ *
+ * The visible credit sits directly under the picture: attribution is a
+ * licence condition for CC BY / CC BY-SA, and alt text is for people
+ * who cannot see the image, so the two never share a field. The same
+ * credit is also listed in the page's "Credits" disclosure.
+ *
+ * `node`, `index` and `isInline` are astro-portabletext's own props.
+ */
+import CommonsImage from './CommonsImage.astro';
+import type { Img } from '../content';
+
+interface Props {
+  node: { img?: Img };
+  index?: number;
+  isInline?: boolean;
+}
+const { node } = Astro.props;
+const img = node.img;
+---
+
+{img && (
+  <figure class="img-frame my-8">
+    <CommonsImage
+      img={img}
+      sizes="(min-width: 768px) 42rem, 92vw"
+      aspect="aspect-[5/3]"
+      class="w-full rounded-lg"
+    />
+    {img.credit && (
+      <figcaption class="mt-2 text-xs text-muted-foreground">{img.credit}</figcaption>
+    )}
+  </figure>
+)}

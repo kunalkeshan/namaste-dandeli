@@ -1,10 +1,13 @@
 import { defineField, defineType } from 'sanity';
+import { orderRankField } from '@sanity/orderable-document-list';
 
 export const marketingPage = defineType({
   name: 'marketingPage',
   title: 'SEO page',
   type: 'document',
   fields: [
+    // Drag-and-drop rank from "Things to do pages"; also orders the /things-to-do cards.
+    orderRankField({ type: 'marketingPage' }),
     defineField({
       name: 'section',
       type: 'string',
@@ -70,9 +73,9 @@ export const marketingPage = defineType({
     defineField({
       name: 'body',
       title: 'Guide body',
-      type: 'blockContent',
+      type: 'guideContent',
       description:
-        'Long-form guide. Heading 1 renders as h2, Heading 2 as h3 (the page title is the only h1). Link to other pages with a relative URL such as /things-to-do/white-water-rafting. Shown after the short sections above.',
+        'Long-form guide. Insert photographs inline with the image block (alt text and credit required for CC images). Heading 1 renders as h2, Heading 2 as h3 (the page title is the only h1). Link to other pages with a relative URL such as /things-to-do/white-water-rafting. Shown after the short sections above.',
     }),
     defineField({
       name: 'quickFactsHeading',
@@ -158,6 +161,14 @@ export const marketingPage = defineType({
       type: 'string',
       description:
         'Matches a stay document `kind` (stays child pages). Also decides which page the homepage card links to: set it only on the main page for a topic.',
+    }),
+    defineField({
+      name: 'gallery',
+      title: 'Photo gallery (carousel)',
+      type: 'array',
+      of: [{ type: 'imageWithMeta' }],
+      description:
+        'Shown as a scrolling carousel near the top of the page. Use real photographs of the place or activity; credit and licence are required for CC images. Never reuse the same asset on a different subject.',
     }),
     defineField({
       name: 'cardImage',

@@ -55,3 +55,4 @@ studio/.sanity/
 Dandeli taxi service*
 scripts/.seed-marketing.ndjson
 scripts/.seed-seo-depth.ndjson
+scripts/.seed-guides.ndjson
