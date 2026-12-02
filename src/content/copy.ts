@@ -32,7 +32,7 @@ export const nav = {
     { href: '/#reviews', label: 'Reviews' },
   ],
   call: 'Call',
-  book: 'Book',
+  book: 'WhatsApp',
   menuOpen: 'Open menu',
 } as const;
 
@@ -86,6 +86,10 @@ export const sections = {
     eyebrow: 'What it costs',
     title: 'A local day, priced the way he actually quotes it',
     cta: 'Call for a quote on your route',
+    routeNote:
+      'Airport and station transfers are quoted by route, so ask Irshad for yours.',
+    routeLink: 'See the routes',
+    paymentLabel: 'Payment',
     seatsLabel: 'Seats',
     perPersonAbout: 'about',
     perPersonSuffix: 'each',

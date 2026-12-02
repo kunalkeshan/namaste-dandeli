@@ -1,34 +1,33 @@
 ---
-import { getContent, whatsappLink } from '../content';
+import { getContent, whatsappLink, telLink } from '../content';
+import PhoneIcon from './icons/Phone.astro';
 import WhatsAppIcon from './icons/WhatsApp.astro';
 
 interface Props {
   message: string;
   label?: string;
 }
-const { message, label = 'Message Irshad on WhatsApp' } = Astro.props;
+const { message, label = 'Message on WhatsApp' } = Astro.props;
 const { site } = await getContent();
 ---
 
 <div class="reveal flex flex-col items-start gap-3 sm:flex-row sm:items-center">
   <a
-    href={whatsappLink(message)}
-    data-track="whatsapp"
+    href={telLink()}
+    data-track="call"
     data-placement="inline"
     class="btn btn-accent inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-6 py-3.5 font-semibold text-accent-foreground"
   >
-    <WhatsAppIcon class="h-5 w-5" />
+    <PhoneIcon size={18} />
+    Call Irshad {site.phoneDisplay}
+  </a>
+  <a
+    href={whatsappLink(message)}
+    data-track="whatsapp"
+    data-placement="inline"
+    class="link-inline btn inline-flex items-center gap-2 text-sm font-medium underline underline-offset-4 hover:no-underline"
+  >
+    <WhatsAppIcon class="h-4 w-4" />
     {label}
   </a>
-  <p class="text-sm text-muted-foreground">
-    Or call{' '}
-    <a
-      class="link-inline"
-      href={`tel:${site.phone}`}
-      data-track="call"
-      data-placement="inline"
-    >
-      {site.phoneDisplay}
-    </a>
-  </p>
 </div>

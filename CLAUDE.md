@@ -244,8 +244,8 @@ wrong, and two were fabricated by research agents on this very project.
   hidden. The WhatsApp mark lived inline in `Hero.astro` and nowhere else, so five
   of six WhatsApp CTAs drew nothing. See `docs/style-guide.md` for the size table.
 - **`/routes` and `/routes/*` may load Leaflet (OpenStreetMap) for driving routes;
-  marketing hub/detail pages may load Flatpickr** in `EnquiryHandoff.astro` for the
-  date-range hand-off — the sanctioned page-level JS besides Motion and analytics.
+  `EnquiryHandoff.astro` (Flatpickr date-range hand-off) is parked: no page renders it, so no
+  Flatpickr loads. Re-adding it to `MarketingDocument.astro` is the one sanctioned page-level JS besides Motion and analytics.
   See `RoutesMapScript.astro`, `EnquiryHandoff.astro`, and `docs/deploy-on-publish.md`.
   Every other route stays zero separate `.js` files. `ViewTransitionTypes.astro` (inline, in `<head>`) is the one
   further script: it tags cross-document View Transitions deeper/shallower. Check with `pnpm verify:content`,

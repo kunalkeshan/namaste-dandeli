@@ -90,23 +90,23 @@ const heroQuote = reviews.find((r) => r.role === 'local-knowledge')!;
     <!-- the decision point -->
     <div class="mt-[clamp(1.25rem,3vh,1.75rem)] flex flex-col items-center gap-3 sm:flex-row sm:justify-center">
       <a
+        href={telLink()}
+        data-track="call"
+        data-placement="hero"
+        class="btn btn-accent inline-flex w-full items-center justify-center gap-2 rounded-xl bg-accent px-7 py-4 text-base font-semibold text-accent-foreground shadow-lg sm:w-auto"
+      >
+        Call {site.phoneDisplay}
+      </a>
+      <a
         href={whatsappLink(copy.waMessages.default)}
         data-track="whatsapp"
         data-placement="hero"
         target="_blank"
         rel="noopener"
-        class="btn btn-accent inline-flex w-full items-center justify-center gap-2 rounded-xl bg-accent px-7 py-4 text-base font-semibold text-accent-foreground shadow-lg sm:w-auto"
+        class="btn btn-ghost inline-flex w-full items-center justify-center gap-2 rounded-xl border border-primary-foreground/30 px-7 py-4 text-base font-semibold sm:w-auto"
       >
         <WhatsAppIcon />
         {copy.hero.whatsappCta}
-      </a>
-      <a
-        href={telLink()}
-        data-track="call"
-        data-placement="hero"
-        class="btn btn-ghost inline-flex w-full items-center justify-center gap-2 rounded-xl border border-primary-foreground/30 px-7 py-4 text-base font-semibold sm:w-auto"
-      >
-        Call {site.phoneDisplay}
       </a>
     </div>
 

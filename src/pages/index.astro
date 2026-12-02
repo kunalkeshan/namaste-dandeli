@@ -25,8 +25,8 @@ import RiverDivider from '../components/RiverDivider.astro';
  * the background actually changes — using one between two bands of
  * the same colour would be decoration for its own sake.
  *
- * hero(deep) │ solo(bg) │ cars(muted) │ activities(bg) │ routes(muted)
- *            │ stays(bg) │ pricing(bg) │ reviews(primary) │ contact(deep)
+ * hero(deep) │ solo(bg) │ pricing(bg) │ cars(muted) │ reviews(primary)
+ *            │ routes(muted) │ activities(bg) │ stays(bg) │ contact(deep)
  */
 /**
  * Title and description come from Sanity, not from this file.
@@ -48,15 +48,16 @@ const { site } = await getContent();
   <RiverDivider from="deep" to="bg" />
   <main id="main">
     <SoloTravel />
-    <Vehicles />
-    <Activities />
-    <Routes />
-    <Stays />
     <Pricing />
-    <RiverDivider from="bg" to="primary" />
+    <Vehicles />
+    <RiverDivider from="muted" to="primary" />
     <Reviews />
+    <RiverDivider from="primary" to="muted" />
+    <Routes />
+    <Activities />
+    <Stays />
   </main>
-  <RiverDivider from="primary" to="deep" />
+  <RiverDivider from="bg" to="deep" />
   <Contact />
   <Motion />
 </Layout>

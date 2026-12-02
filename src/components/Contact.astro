@@ -53,26 +53,31 @@ const { site, copy } = await getContent();
 
         <div class="mt-8 flex flex-col gap-3 sm:flex-row">
           <a
+            href={telLink()}
+            data-track="call"
+            data-placement="contact"
+            class="btn btn-accent inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-6 py-4 font-semibold text-accent-foreground"
+          >
+            <PhoneIcon size={18} />
+            {site.phoneDisplay}
+          </a>
+          <a
             href={whatsappLink(copy.waMessages.default)}
             data-track="whatsapp"
             data-placement="contact"
             target="_blank"
             rel="noopener"
-            class="btn btn-accent inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-6 py-4 font-semibold text-accent-foreground"
+            class="btn btn-ghost inline-flex items-center justify-center gap-2 rounded-xl border border-primary-foreground/30 px-6 py-4 font-semibold"
           >
             <WhatsAppIcon />
             WhatsApp
           </a>
-          <a
-            href={telLink()}
-            data-track="call"
-            data-placement="contact"
-            class="btn btn-ghost inline-flex items-center justify-center gap-2 rounded-xl border border-primary-foreground/30 px-6 py-4 font-semibold"
-          >
-            <PhoneIcon size={18} />
-            {site.phoneDisplay}
-          </a>
         </div>
+        {site.paymentMethods.confirmed && (
+          <p class="mt-4 text-sm text-primary-foreground/70">
+            {copy.sections.pricing.paymentLabel}: {site.paymentMethods.value}
+          </p>
+        )}
       </div>
 
       <!-- NAP — plain crawlable text, exactly as on Google -->

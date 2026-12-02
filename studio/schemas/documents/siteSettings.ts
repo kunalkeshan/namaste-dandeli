@@ -67,6 +67,14 @@ export const siteSettings = defineType({
       type: 'confirmedFact',
       group: 'contact',
     }),
+    defineField({
+      name: 'paymentMethods',
+      title: 'Payment methods',
+      type: 'confirmedFact',
+      group: 'contact',
+      description:
+        'Shown beside the fares and in the contact block. Unconfirmed = the line is omitted.',
+    }),
 
     defineField({
       name: 'address',

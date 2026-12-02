@@ -162,6 +162,7 @@ async function loadContent() {
     phone: string;
     whatsapp: Confirmed<string>;
     hours: Confirmed<string>;
+    paymentMethods: Confirmed<string>;
     google: Record<string, any> & {
       rating: number;
       reviewCount: number;
@@ -183,6 +184,7 @@ async function loadContent() {
     },
     whatsapp: narrowConfirmed<string>(s.whatsapp, 'site.whatsapp'),
     hours: narrowConfirmed<string>(s.hours, 'site.hours'),
+    paymentMethods: narrowConfirmed<string>(s.paymentMethods, 'site.paymentMethods'),
   };
 
   const vehicles: (Vehicle & { photos: Img[] })[] = (raw.vehicles ?? []).map(
@@ -441,6 +443,7 @@ export async function launchBlockers() {
   };
   add('site.hours', c.site.hours);
   add('site.whatsapp', c.site.whatsapp);
+  add('site.paymentMethods', c.site.paymentMethods);
   c.routes.forEach((r, i) => add(`routes[${i}] ${r.from}`, r.distance));
   c.assurances.forEach((a, i) => add(`assurances[${i}]`, a));
   return out;

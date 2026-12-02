@@ -25,12 +25,28 @@ const add = (field, f) => {
 
 add('site.hours', c.site?.hours);
 add('site.whatsapp', c.site?.whatsapp);
+add('site.paymentMethods', c.site?.paymentMethods);
 (c.routes ?? []).forEach((r, i) => add(`routes[${i}] ${r.from}`, r.distance));
 (c.assurances ?? []).forEach((a, i) => add(`assurances[${i}]`, a));
 (c.marketingSeeds ?? []).forEach((s) => {
   if (s.blocker && !s.blocker.startsWith('DECIDED:'))
     out.push({ field: `marketing ${s.section}/${s.slug}`, blocker: s.blocker });
 });
+
+/* Policy questions with no site field behind them yet: they gate copy we
+   have chosen NOT to publish until Irshad answers. Delete a line once answered. */
+out.push(
+  {
+    field: 'policy cancellation',
+    blocker:
+      'What is the cancellation policy for a car, or a stay he arranged? Discuss with Irshad before any wording goes on the site.',
+  },
+  {
+    field: 'policy availability',
+    blocker:
+      "How does he confirm that the car and the stay are free on the customer's dates, and how quickly does he reply?",
+  },
+);
 
 if (out.length === 0) {
   console.log('\nNo outstanding blockers — every fact is confirmed.\n');

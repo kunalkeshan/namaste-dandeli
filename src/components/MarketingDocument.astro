@@ -7,7 +7,6 @@ import MarketingHero from './MarketingHero.astro';
 import FaqSection from './FaqSection.astro';
 import PageQuotes from './PageQuotes.astro';
 import InlineCta from './InlineCta.astro';
-import EnquiryHandoff from './EnquiryHandoff.astro';
 import RouteOsmMap from './RouteOsmMap.astro';
 import RoutesMapScript from './RoutesMapScript.astro';
 import MarketingHubCards from './MarketingHubCards.astro';
@@ -299,11 +298,9 @@ const distanceLine =
           />
           <div class="space-y-6">
             <InlineCta message={page.whatsappMessage} />
-            <EnquiryHandoff
-              section={page.section}
-              topic={page.enquiryTopic}
-              message={page.whatsappMessage}
-            />
+            {/* EnquiryHandoff (date picker + group size) is parked, not deleted:
+                the call-first InlineCta above is the only CTA for now. Re-add
+                <EnquiryHandoff section topic message /> here to bring it back. */}
           </div>
         </div>
       </div>

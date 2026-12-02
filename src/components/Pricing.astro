@@ -52,6 +52,22 @@ const perPersonLine = (s: (typeof slabs)[number]) =>
 
   <p class="measure reveal mt-8 text-muted-foreground">{note}</p>
 
+  {site.paymentMethods.confirmed && (
+    <p class="measure reveal mt-4 text-muted-foreground">
+      {t.paymentLabel}: {site.paymentMethods.value}.
+    </p>
+  )}
+
+  <p class="measure reveal mt-4 text-muted-foreground">
+    {t.routeNote}{' '}
+    <a
+      href="#getting-here"
+      class="link-inline underline underline-offset-4 hover:no-underline"
+    >
+      {t.routeLink}
+    </a>
+  </p>
+
   <a
     href={telLink()}
     data-track="call"

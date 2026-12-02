@@ -49,6 +49,7 @@ export const CONTENT_QUERY = defineQuery(`{
     phone, phoneDisplay, email,
     whatsapp ${FACT},
     hours ${FACT},
+    paymentMethods ${FACT},
     address, serviceAreas, google,
     seo
   },
