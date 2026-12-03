@@ -332,6 +332,7 @@ deliberately excluded — see `scripts/asset-manifest.json` for each reason, and
 | `docs/style-guide.md`    | Tokens, type scale, motion curves, component rules            |
 | `docs/seo.md`            | Schema decisions, including why there is no `aggregateRating` |
 | `docs/launch-runbook.md` | Live status, off-site checklist, ongoing ops                  |
+| `docs/analytics.md`      | Event flow, GTM/GA4 setup steps, troubleshooting              |
 
 ## Reference
 
