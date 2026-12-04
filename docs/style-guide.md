@@ -115,13 +115,17 @@ Moving to `ClientRouter` later means re-initialising Motion, FAQ, Leaflet and Fl
 | --------------------------------------------- | --------------------------------------------------------------------- |
 | `.btn`                                        | transform + shadow + background transitions; `:active` scales to 0.97 |
 | `.btn-primary` / `.btn-accent` / `.btn-ghost` | hover colours, darkening not lightening                               |
-| `.link-inline`                                | inline link with a 44px `::after` hit area on coarse pointers         |
-| `.reveal` / `.reveal-child`                   | scroll reveal, gated behind `[data-reveal-ready]`                     |
-| `.img-frame`                                  | clips the hover zoom                                                  |
-| `.rail`                                       | scroll-snap carousel with edge bleed, zero JS                         |
-| `.marquee`                                    | masked, pauses on hover, stops under reduced motion                   |
-| `.sticky-col`                                 | `position: sticky` at ≥1024px                                         |
-| `.decal`                                      | the Rajdhani voice                                                    |
+| `.btn-outline`                                | secondary on light bands (`btn-ghost` is dark-only): green tint hover |
+
+Every CTA carries a `.btn` **variant**: secondary on dark = `btn-ghost`, on light = `btn-outline`.
+A bare `.btn` lifts but never changes colour. `verify:content` fails any WhatsApp link without one.
+| `.link-inline` | inline link with a 44px `::after` hit area on coarse pointers |
+| `.reveal` / `.reveal-child` | scroll reveal, gated behind `[data-reveal-ready]` |
+| `.img-frame` | clips the hover zoom |
+| `.rail` | scroll-snap carousel with edge bleed, zero JS |
+| `.marquee` | masked, pauses on hover, stops under reduced motion |
+| `.sticky-col` | `position: sticky` at ≥1024px |
+| `.decal` | the Rajdhani voice |
 
 **The fleet card's divider.** In `Vehicles.astro` the "who it suits" paragraph carries
 `flex-1` and the note carries a fixed `mt-5` plus `min-h-[4.5rem]`. That looks odd —

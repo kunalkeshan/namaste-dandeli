@@ -575,6 +575,31 @@ if (!failures.some((f) => f.startsWith('footer band'))) {
   ok('footer band', 'every footer sets its own dark ground');
 }
 
+/* 9b. Every WhatsApp CTA carries a .btn variant ----------------------
+   The secondary WhatsApp button once shipped as `btn` with no variant, so
+   it lifted on hover but never changed background — unlike the nav's.
+   `btn-ghost` is for dark bands, `btn-outline` for paper. */
+{
+  const bad = [];
+  for (const f of walk(DIST).filter((f) => f.endsWith('.html'))) {
+    const page = readFileSync(f, 'utf8');
+    for (const m of page.matchAll(/<a\b[^>]*>/g)) {
+      const tag = m[0];
+      if (!/data-track="whatsapp"/.test(tag)) continue;
+      const cls = tag.match(/class="([^"]*)"/)?.[1] ?? '';
+      if (!/\bbtn-(primary|accent|ghost|outline)\b/.test(cls)) bad.push(f);
+    }
+  }
+  if (bad.length) {
+    fail(
+      'whatsapp cta variant',
+      `WhatsApp link without btn-primary/accent/ghost/outline in: ${[...new Set(bad)].join(', ')}`,
+    );
+  } else {
+    ok('whatsapp cta variant', 'every WhatsApp CTA has a button variant');
+  }
+}
+
 /* 10. BAND mirrors @theme, and every dark band has a river edge -----
    src/styles/bands.ts carries the four band colours as hex, because an
    SVG `fill` cannot read a CSS custom property — so the divider needs
