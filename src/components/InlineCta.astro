@@ -25,9 +25,9 @@ const { site } = await getContent();
     href={whatsappLink(message)}
     data-track="whatsapp"
     data-placement="inline"
-    class="link-inline btn inline-flex items-center gap-2 text-sm font-medium underline underline-offset-4 hover:no-underline"
+    class="btn btn-outline inline-flex items-center justify-center gap-2 rounded-xl border border-primary/40 px-6 py-3.5 font-semibold text-primary"
   >
-    <WhatsAppIcon class="h-4 w-4" />
+    <WhatsAppIcon size={18} />
     {label}
   </a>
 </div>

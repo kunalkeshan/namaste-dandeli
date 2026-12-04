@@ -294,6 +294,12 @@ summary {
   .btn-ghost:hover {
     background-color: rgb(255 255 255 / 0.14);
   }
+  /* Light-surface secondary: the btn-ghost of paper backgrounds. A white
+     tint is invisible on paper, so this tints toward primary green. */
+  .btn-outline:hover {
+    background-color: rgb(15 61 46 / 0.08);
+    border-color: rgb(15 61 46 / 0.7);
+  }
 }
 
 /* --- image frames ----------------------------------------------- */
